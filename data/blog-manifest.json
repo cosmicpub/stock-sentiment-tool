@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-11-28T20:24:32.402100+00:00",
+  "generated_at": "2026-11-29T20:44:53.248272+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis 2026: Is UK a Buy in the Real Estate Sector?",
+      "excerpt": "Explore a detailed analysis of Ucommune International Ltd (UK) stock in 2026, examining its industry position, financial outlook, risks, and opportunities for investors.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/uk-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SHIP",
+      "title": "Seanergy Maritime Holdings Corp (SHIP) Stock Analysis: Is SHIP a Buy Amid Maritime Sector Headwinds?",
+      "excerpt": "Review Seanergy Maritime Holdings Corp's (SHIP) stock forecast, key risks, and investment outlook as maritime industry navigates geopolitical tensions and operational challenges.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/ship-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is It Time to Buy This Textiles Leader?",
+      "excerpt": "Explore a bullish outlook on Amer Sports Inc (AS) with key growth drivers, valuation insights, and risks shaping its 2026 stock forecast. Is it a buy?",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 87,
+      "href": "/blog/as-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108139648-1746134589250-GettyImages-2188101054.jpg?v=1794627082&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is Now the Time to Buy This Semiconductor Play?",
+      "excerpt": "Explore ON Semiconductor's 2026 outlook, competitive stance, and key risks shaping its stock forecast. Is ON a buy amid market neutrality?",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 60,
+      "href": "/blog/on-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "SAY Stock Analysis: Is Saratoga Investment Corp a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Saratoga Investment Corp's current challenges in financial services, bearish market cues, and potential outlook in our detailed SAY stock analysis.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 40,
+      "href": "/blog/say-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108559464-1795626353817-gettyimages-2209671464-20250204_tuesdaydc_0889.jpeg?v=1795626423&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in Banking Sector 2026?",
+      "excerpt": "Byline Bancorp (BY) trades at $38.05 amid a neutral outlook. Explore valuation, risks, and growth factors shaping its 2026 stock forecast.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 23,
+      "href": "/blog/by-news-impact-2026-11-29-2044.html",
+      "published_date": "2026-11-29",
+      "generated_at": "2026-11-29T20:44:53.248272+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108559006-1795577207865-CNBC_Conflicts_Blue.jpg?v=1795577413&w=1920&h=1080"
+    },
     {
       "ticker": "AS",
       "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles and Apparel Sector?",
@@ -45827,5 +45899,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-11-28T20:24:32.402100+00:00"
+  "market_data_as_of": "2026-11-29T20:44:53.248272+00:00"
 }

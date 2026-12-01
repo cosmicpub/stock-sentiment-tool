@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-11-29T20:44:53.248272+00:00",
+  "generated_at": "2026-12-01T02:46:59.326142+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AN",
+      "title": "AutoNation, Inc. (AN) Stock Analysis: Is AN a Buy Amid Bullish Retail Momentum?",
+      "excerpt": "Discover why AutoNation (AN) is attracting investor optimism with strong retail fundamentals, valuation insights, and growth prospects in our latest analysis.",
+      "sentiment": "Bullish",
+      "score": 4,
+      "impact_score": 25,
+      "href": "/blog/an-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108313286-1779984887610-gettyimages-2276728593-jung-awssummi260520_npoGy.jpeg?v=1779984913&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Bullish Sentiment in Apparel Sector?",
+      "excerpt": "Explore the bullish outlook for Amer Sports Inc (AS) stock, key growth drivers, valuation insights, and risks in the textiles and apparel market for 2026.",
+      "sentiment": "Bullish",
+      "score": 6,
+      "impact_score": 89,
+      "href": "/blog/as-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108558510-17955382252025-12-03t204444z_113434763_rc279ia3tyb1_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795538273&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Bearish Trends and What Investors Should Watch in 2026",
+      "excerpt": "ON Semiconductor Corp faces bearish sentiment amid semiconductor sector pressures. Our analysis breaks down key risks, valuation, and outlook for investors.",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 80,
+      "href": "/blog/on-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108234443-1764600592348-gettyimages-2248313265-BLACK_FRIDAY_SHOPPING.jpeg?v=1766493674&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services Today?",
+      "excerpt": "Explore Saratoga Investment Corp (SAY) stock analysis with insights on valuation, risks, and market sentiment. Is SAY poised for gains or caution?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 45,
+      "href": "/blog/say-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is This AI Technology Leader a Buy in 2026?",
+      "excerpt": "Explore our deep dive into C3.ai's stock performance, growth prospects and risks amid evolving AI industry dynamics for an informed 2026 investment decision.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/ai-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AN",
+      "title": "AutoNation, Inc. (AN) Stock Analysis: Is AN a Buy Amid Bullish Momentum?",
+      "excerpt": "Explore our detailed AutoNation stock analysis to discover whether AN is a buy as bullish sentiment builds, backed by strong retail fundamentals and growth prospects.",
+      "sentiment": "Bullish",
+      "score": 4,
+      "impact_score": 25,
+      "href": "/blog/an-news-impact-2026-12-01-0246.html",
+      "published_date": "2026-12-01",
+      "generated_at": "2026-12-01T02:46:59.326142+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "UK",
       "title": "Ucommune International Ltd (UK) Stock Analysis 2026: Is UK a Buy in the Real Estate Sector?",
@@ -45899,5 +45971,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-11-29T20:44:53.248272+00:00"
+  "market_data_as_of": "2026-12-01T02:46:59.326142+00:00"
 }

@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-02T11:01:19.820133+00:00",
+  "generated_at": "2026-12-02T12:33:28.845412+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis: Is FOUR a Buy Amid Bullish Sentiment in Financial Services?",
+      "excerpt": "Explore Shift4 Payments (FOUR) stock forecast as bullish trends excite investors. Unpack valuation, growth drivers, and risks in this detailed analysis.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 16,
+      "href": "/blog/four-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108514089-1793748127416-gettyimages-2302952809-1577005-fi-disney-job-cuts-04-mjc.jpeg?v=1793748191&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Growth?",
+      "excerpt": "Explore ON Semiconductor's latest performance, growth drivers, and market outlook in our detailed 2026 stock analysis. Find out if ON is a smart buy now.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 85,
+      "href": "/blog/on-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560990-1796068317328-gettyimages-2307560832-macysincnysemthirdquarterearningsreport0013.jpeg?v=1796068351&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Bullish Momentum in Apparel Sector?",
+      "excerpt": "Explore our detailed Amer Sports Inc (AS) stock analysis covering bullish sentiment, valuation insights, competitive edge, and key risks to help you decide if AS shares are a buy today.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 83,
+      "href": "/blog/as-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560267-1795803600750-gettyimages-2305797251-261121_tohomes_112.jpeg?v=1796166952&w=1920&h=1080"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in December 2026?",
+      "excerpt": "Explore our comprehensive Alexandria Real Estate Equities (ARE) stock analysis highlighting key risks, valuation, and long-term outlook for savvy investors.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 29,
+      "href": "/blog/are-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is IT a Buy Amid Tech Sector Shifts?",
+      "excerpt": "Explore Gartner's latest stock outlook as the tech giant navigates industry changes and competitive pressures. We break down the key factors shaping IT's near-term and long-term prospects.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 25,
+      "href": "/blog/it-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AN",
+      "title": "AutoNation (AN) Stock Analysis 2026: Is AN a Buy in the Current Retail Landscape?",
+      "excerpt": "Dive into AutoNation's 2026 outlook with expert stock analysis examining valuation, risks, and long-term growth potential in the retail sector.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 22,
+      "href": "/blog/an-news-impact-2026-12-02-1233.html",
+      "published_date": "2026-12-02",
+      "generated_at": "2026-12-02T12:33:28.845412+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/107308399-1695916881379-alle.jpg?v=1695917442&w=1920&h=1080"
+    },
     {
       "ticker": "IT",
       "title": "Gartner, Inc. (IT) Stock Analysis: Is Gartner a Buy Amid Bullish Momentum?",
@@ -46043,5 +46115,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-02T11:01:19.820133+00:00"
+  "market_data_as_of": "2026-12-02T12:33:28.845412+00:00"
 }

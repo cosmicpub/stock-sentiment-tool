@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-03T15:09:47.310002+00:00",
+  "generated_at": "2026-12-03T16:43:15.521231+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's latest stock outlook in the textiles and luxury goods sector with key insights, risks, and valuation considerations for investors.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 94,
+      "href": "/blog/as-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108328944-1782851616743-gettyimages-2284068406-_73a9407_e0ehpwoj.jpeg?v=1782851800&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy in the Bullish Semiconductor Market?",
+      "excerpt": "Explore our detailed ON Semiconductor stock analysis to understand why this bullish semiconductor player could be a compelling buy amid tech growth.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 87,
+      "href": "/blog/on-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108274479-1772746404370-gettyimages-2264986680-dsc08261_dgasbgjf.jpeg?v=1772746679&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is Gartner a Buy in the Evolving Tech Landscape?",
+      "excerpt": "Explore Gartner, Inc.'s latest stock analysis and forecast as the tech leader navigates an increasingly competitive market. Is IT stock a buy now?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 47,
+      "href": "/blog/it-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is Now the Time to Buy in Real Estate?",
+      "excerpt": "Explore Alexandria Real Estate Equities (ARE) stock forecast and whether this real estate giant is a buy amid evolving market conditions and rental trends.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 43,
+      "href": "/blog/are-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+    },
+    {
+      "ticker": "HAS",
+      "title": "Hasbro, Inc. (HAS) Stock Analysis: Is Now the Time to Buy Leisure Products Giant?",
+      "excerpt": "Explore Hasbro\u2019s bullish momentum in the leisure products sector, key growth drivers, risks, and whether HAS stock fits your portfolio in 2026.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 27,
+      "href": "/blog/has-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "SAY Stock Analysis: Is Saratoga Investment Corp a Buy in Today's Market?",
+      "excerpt": "Explore Saratoga Investment Corp\u2019s current valuation, financial health, and market outlook to decide if SAY stock fits your portfolio now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 19,
+      "href": "/blog/say-news-impact-2026-12-03-1643.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T16:43:15.521231+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080"
+    },
     {
       "ticker": "HAS",
       "title": "Hasbro, Inc. (HAS) Stock Analysis: Is Hasbro a Buy in 2026?",
@@ -46187,5 +46259,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-03T15:09:47.310002+00:00"
+  "market_data_as_of": "2026-12-03T16:43:15.521231+00:00"
 }

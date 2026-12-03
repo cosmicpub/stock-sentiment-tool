@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-02T12:33:28.845412+00:00",
+  "generated_at": "2026-12-03T15:09:47.310002+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "HAS",
+      "title": "Hasbro, Inc. (HAS) Stock Analysis: Is Hasbro a Buy in 2026?",
+      "excerpt": "Explore Hasbro's bullish outlook, valuation insights, and growth drivers in our detailed stock analysis to determine if HAS is a buy today.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 23,
+      "href": "/blog/has-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108356356-1788182025660-gettyimages-2267901553-CANADA_AUTO_SHOW.jpeg?v=1789776138&w=1920&h=1080"
+    },
+    {
+      "ticker": "LNG",
+      "title": "Cheniere Energy (LNG) Stock Analysis: Is This Energy Giant a Buy Amid Regional Risks?",
+      "excerpt": "Explore our detailed Cheniere Energy stock analysis examining the bearish sentiment, geopolitical risks, and long-term prospects. Is LNG stock a buy now?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 17,
+      "href": "/blog/lng-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "OUT",
+      "title": "OUTFRONT Media Inc (OUT) Stock Analysis: Is OUT a Buy in the Real Estate Sector?",
+      "excerpt": "Explore OUTFRONT Media Inc\u2019s latest fundamentals, market position, and future outlook to decide if OUT stock is a worthwhile investment in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/out-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108514089-1793748127416-gettyimages-2302952809-1577005-fi-disney-job-cuts-04-mjc.jpeg?v=1793748191&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis 2026: Is It a Buy Amid Bullish Sentiment?",
+      "excerpt": "Explore ON Semiconductor's 2026 stock forecast with bullish momentum, industry insights, and potential risks. Is ON a buy for your portfolio today?",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 97,
+      "href": "/blog/on-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108301157-1777741276136-Buffett13.jpg?v=1777741317&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Neutral Sentiment but Watch Key Industry Trends",
+      "excerpt": "Explore Amer Sports Inc's current neutral stance amid evolving textiles and apparel market dynamics. Our detailed AS stock analysis highlights outlook and risks.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 89,
+      "href": "/blog/as-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108328944-1782851616743-gettyimages-2284068406-_73a9407_e0ehpwoj.jpeg?v=1782851800&w=1920&h=1080"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is NOW the Time to Buy REIT Leader?",
+      "excerpt": "Explore our detailed Alexandria Real Estate Equities stock analysis revealing neutral sentiment, market factors, and key risks impacting this REIT's prospects.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 54,
+      "href": "/blog/are-news-impact-2026-12-03-1509.html",
+      "published_date": "2026-12-03",
+      "generated_at": "2026-12-03T15:09:47.310002+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/107420718-1716909881251-gettyimages-1247605254-jung-thirdday230301_np0Lv.jpeg?v=1723835035&w=1920&h=1080"
+    },
     {
       "ticker": "FOUR",
       "title": "Shift4 Payments (FOUR) Stock Analysis: Is FOUR a Buy Amid Bullish Sentiment in Financial Services?",
@@ -46115,5 +46187,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-02T12:33:28.845412+00:00"
+  "market_data_as_of": "2026-12-03T15:09:47.310002+00:00"
 }

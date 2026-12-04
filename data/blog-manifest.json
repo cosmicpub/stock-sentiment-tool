@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-04T09:45:54.448640+00:00",
+  "generated_at": "2026-12-04T21:02:42.792019+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Player a Buy Amid Sector Jitters?",
+      "excerpt": "C3.ai (AI) struggles at $6.73 amidst AI sector volatility and competition fears. We dissect growth outlook, risks, and whether AI is a prudent buy now.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 38,
+      "href": "/blog/ai-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108469835-1793120540409-Screenshot_2026-10-27_at_10008_PM.png?v=1793474850&w=1920&h=1080"
+    },
+    {
+      "ticker": "GOLD",
+      "title": "Gold.com Inc (GOLD) Stock Analysis: Is GOLD a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Gold.com Inc's current bearish outlook with key drivers, valuation insights, and a detailed stock forecast. Is GOLD a buying opportunity now?",
+      "sentiment": "Bearish",
+      "score": -4,
+      "impact_score": 19,
+      "href": "/blog/gold-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "KEY",
+      "title": "KeyCorp (KEY) Stock Analysis: Is KEY a Buy Amid Bullish Banking Sector Trends?",
+      "excerpt": "Explore our detailed KeyCorp stock analysis for 2026. Discover why the bullish outlook and key catalysts might make KEY an attractive buy in banking now.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 17,
+      "href": "/blog/key-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108371025-1790862914516-sanjay1.jpg?v=1790863046&w=1920&h=1080"
+    },
+    {
+      "ticker": "PM",
+      "title": "Philip Morris International (PM) Stock Analysis: Is It a Buy Amid Industry Challenges?",
+      "excerpt": "Explore Philip Morris International's growth prospects, risks from regulatory pressures, and valuation insights in this comprehensive PM stock analysis.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 12,
+      "href": "/blog/pm-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis 2026: Is ON a Buy Amid Industry Bullishness?",
+      "excerpt": "ON Semiconductor shows strong momentum in 2026 with bullish sentiment. We dissect its growth prospects, competitive stance, valuation, and risks to answer: Is ON a buy?",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 95,
+      "href": "/blog/on-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is It a Buy Amid Bearish Sentiment?",
+      "excerpt": "Discover the latest Amer Sports Inc (AS) stock analysis revealing bearish sentiment and key risks investors should consider before buying at $30.41.",
+      "sentiment": "Bearish",
+      "score": -4,
+      "impact_score": 71,
+      "href": "/blog/as-news-impact-2026-12-04-2102.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T21:02:42.792019+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
+    },
     {
       "ticker": "BACK",
       "title": "IMAC Holdings Inc (BACK) Stock Analysis 2026: Is BACK a Buy Amid Bearish Sentiment?",
@@ -46331,5 +46403,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-04T09:45:54.448640+00:00"
+  "market_data_as_of": "2026-12-04T21:02:42.792019+00:00"
 }

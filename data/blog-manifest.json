@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-04T21:02:42.792019+00:00",
+  "generated_at": "2026-12-04T22:04:42.280045+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "DROP",
+      "title": "Fuse Science Inc (DROP) Stock Analysis: Is This Technology Penny Stock a Buy Amid Bearish Sentiment?",
+      "excerpt": "Dive into our detailed analysis of Fuse Science Inc (DROP) stock trading at $0.01 with a bearish outlook. Discover key risks and whether it's worth considering.",
+      "sentiment": "Bearish",
+      "score": -6,
+      "impact_score": 21,
+      "href": "/blog/drop-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Strong Buy Amid Semiconductor Sector Shifts?",
+      "excerpt": "Explore ON Semiconductor's bullish outlook and key growth drivers in this detailed stock analysis, highlighting why ON remains a compelling buy in 2026.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 95,
+      "href": "/blog/on-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108469835-1793120540409-Screenshot_2026-10-27_at_10008_PM.png?v=1793474850&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore our detailed analysis of Amer Sports Inc (AS), focusing on its bearish sentiment, industry outlook, and whether now is the right time to buy this textile stock.",
+      "sentiment": "Bearish",
+      "score": -6,
+      "impact_score": 68,
+      "href": "/blog/as-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This Technology Play a Buy Amidst Market Jitters?",
+      "excerpt": "Explore our in-depth C3.ai stock analysis to uncover if AI's current $6.73 price point presents an opportunity or risk in today\u2019s shifting AI sector landscape.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 38,
+      "href": "/blog/ai-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore Saratoga Investment Corp's latest performance, valuation, and risks in our detailed SAY stock analysis to decide if it's a buy in the financial services sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/say-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564933-1796413862036-gettyimages-2222324460-dsc09160.jpeg?v=1796413994&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "BY Stock Analysis: Byline Bancorp Inc Stock Forecast & Outlook \u2014 Is BY a Buy?",
+      "excerpt": "Byline Bancorp Inc (BY) sentiment update with bull/bear scenarios, risk analysis, and the key signals investors should watch next.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 23,
+      "href": "/blog/by-news-impact-2026-12-04-2204.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T22:04:42.280045+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1795535042&w=1920&h=1080"
+    },
     {
       "ticker": "AI",
       "title": "C3.ai (AI) Stock Analysis: Is This AI Player a Buy Amid Sector Jitters?",
@@ -46403,5 +46475,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-04T21:02:42.792019+00:00"
+  "market_data_as_of": "2026-12-04T22:04:42.280045+00:00"
 }

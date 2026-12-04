@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-03T16:43:15.521231+00:00",
+  "generated_at": "2026-12-04T09:45:54.448640+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BACK",
+      "title": "IMAC Holdings Inc (BACK) Stock Analysis 2026: Is BACK a Buy Amid Bearish Sentiment?",
+      "excerpt": "IMAC Holdings Inc (BACK) trades near zero with bearish sentiment clouding biotech hopes. Explore risks, valuation, and outlook in our comprehensive stock analysis.",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 29,
+      "href": "/blog/back-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560795-1796054475551-gettyimages-2307526686-mms25058_tti4x8yz.jpeg?v=1796054501&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in the Current Banking Landscape?",
+      "excerpt": "Explore our detailed Byline Bancorp Inc (BY) stock analysis, assessing its financial health, growth prospects, and risks to decide if BY is a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/by-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080"
+    },
+    {
+      "ticker": "PATH",
+      "title": "UiPath Inc (PATH) Stock Analysis: Is PATH a Buy Amid Neutral Tech Sentiment in 2026?",
+      "excerpt": "Explore our deep dive into UiPath (PATH), examining its stock outlook, valuation, risks, and opportunities in a cautious tech market environment.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/path-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is This Textiles Giant Worth Buying Amid Bearish Sentiment?",
+      "excerpt": "Explore our in-depth Amer Sports Inc stock analysis amid bearish signals, industry challenges, and valuation insights to decide if AS is a buy now.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 83,
+      "href": "/blog/as-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108328944-1782851616743-gettyimages-2284068406-_73a9407_e0ehpwoj.jpeg?v=1782851800&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis and Forecast: Is ON a Buy in 2026?",
+      "excerpt": "Explore ON Semiconductor's bullish outlook in the semiconductor sector, key growth drivers, and risks shaping its stock forecast for 2026 and beyond.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 72,
+      "href": "/blog/on-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108013466-1722342640910-gettyimages-1726779631-AUSTRALIA_SXSW.jpeg?v=1722342663&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy in Today's Tech Landscape?",
+      "excerpt": "Explore our detailed Gartner, Inc. stock analysis covering recent price action, market sentiment, and growth prospects to decide if IT is a buy now.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 40,
+      "href": "/blog/it-news-impact-2026-12-04-0945.html",
+      "published_date": "2026-12-04",
+      "generated_at": "2026-12-04T09:45:54.448640+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108273013-1772567406505-gettyimages-2260892699-dsc08488-edit-4.jpeg?v=1772567435&w=1920&h=1080"
+    },
     {
       "ticker": "AS",
       "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Neutral Sentiment?",
@@ -46259,5 +46331,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-03T16:43:15.521231+00:00"
+  "market_data_as_of": "2026-12-04T09:45:54.448640+00:00"
 }

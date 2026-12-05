@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-04T22:04:42.280045+00:00",
+  "generated_at": "2026-12-05T20:44:33.910310+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AN",
+      "title": "AutoNation, Inc. (AN) Stock Analysis: Is AN a Buy Amid Retail Sector Dynamics?",
+      "excerpt": "Explore our detailed analysis of AutoNation, Inc. (AN) stock, evaluating market position, financials, and risks to decide if AN is a smart buy now.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 23,
+      "href": "/blog/an-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108565189-1796452168032-Screenshot_2026-12-05_at_12903_AM.png?v=1796452229&w=1920&h=1080"
+    },
+    {
+      "ticker": "HOOD",
+      "title": "Robinhood Markets, Inc. (HOOD) Stock Analysis: Is HOOD a Buy Amid Market Neutral Sentiment?",
+      "excerpt": "Explore Robinhood Markets' current stock outlook, key growth drivers, risks, valuation insights, and whether HOOD shares make a compelling buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/hood-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080"
+    },
+    {
+      "ticker": "FUND",
+      "title": "Sprott Focus Trust Inc (FUND) Stock Analysis: Is FUND a Buy in 2026?",
+      "excerpt": "Explore the latest Sprott Focus Trust Inc (FUND) stock analysis including key price insights, market sentiment, and long-term outlook for investors in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 18,
+      "href": "/blog/fund-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564053-1796332137027-gettyimages-2292375241-US_STOCKS.jpeg?v=1796332155&w=1920&h=1080"
+    },
+    {
+      "ticker": "HE",
+      "title": "Hawaiian Electric Industries (HE) Stock Analysis: Is HE a Buy in 2026?",
+      "excerpt": "Explore Hawaiian Electric Industries' outlook for 2026. We analyze HE's valuation, industry position, risks, and whether it\u2019s a buy in the utilities sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 17,
+      "href": "/blog/he-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SIX",
+      "title": "Six Flags Entertainment Corp (SIX) Stock Analysis: Is SIX a Buy in the Leisure Industry?",
+      "excerpt": "Explore Six Flags Entertainment Corp's current outlook, financial snapshot, and key risks to determine if SIX stock is a promising buy in the leisure sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/six-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "LINE",
+      "title": "Lineage, Inc. (LINE) Stock Analysis: Is LINE a Buy in the Current Real Estate Market?",
+      "excerpt": "Explore our in-depth analysis of Lineage, Inc. (LINE), examining its market position, valuation, and growth prospects to determine if it's a worthwhile real estate investment today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/line-news-impact-2026-12-05-2044.html",
+      "published_date": "2026-12-05",
+      "generated_at": "2026-12-05T20:44:33.910310+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "DROP",
       "title": "Fuse Science Inc (DROP) Stock Analysis: Is This Technology Penny Stock a Buy Amid Bearish Sentiment?",
@@ -46475,5 +46547,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-04T22:04:42.280045+00:00"
+  "market_data_as_of": "2026-12-05T20:44:33.910310+00:00"
 }

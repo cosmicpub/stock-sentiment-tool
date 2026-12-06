@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-05T20:44:33.910310+00:00",
+  "generated_at": "2026-12-06T20:45:37.205995+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Sector Shifts?",
+      "excerpt": "Explore ON Semiconductor's current valuation, growth prospects, and risks in the evolving semiconductor industry to decide if ON stock is a good investment now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 70,
+      "href": "/blog/on-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108214972-1761076170998-gettyimages-2242438987-_kr10890_zfi1yh5s.jpeg?v=1761076262&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Explore Amer Sports Inc's latest stock performance, sector context, valuation, and key risks to determine if AS shares are a compelling buy for 2026.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 69,
+      "href": "/blog/as-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy Amid Neutral Market Sentiment?",
+      "excerpt": "Explore Byline Bancorp's current positioning with a detailed BY stock analysis. Understand key risks, valuation, and long-term outlook to decide if BY is a buy.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 45,
+      "href": "/blog/by-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Leader a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore the bearish outlook on C3.ai stock, key risks in AI tech, and what investors should watch before considering a position in AI.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 35,
+      "href": "/blog/ai-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108561889-1796162279489-gettyimages-2263885726-dag01588copy2.jpeg?v=1796162298&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is This Technology Leader a Buy in December 2026?",
+      "excerpt": "Explore Gartner, Inc.'s current valuation, market position, and outlook amid a neutral sentiment backdrop to determine if IT stock is a buy now.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 23,
+      "href": "/blog/it-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560856-1796058288275-Charity_in_Regency_attire.jpeg?v=1796058403&w=1920&h=1080"
+    },
+    {
+      "ticker": "HOOD",
+      "title": "Robinhood Markets, Inc. (HOOD) Stock Analysis: Is HOOD a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Robinhood's current position in financial services, key growth drivers, risks, and valuation insights to determine if HOOD stock is a smart buy right now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/hood-news-impact-2026-12-06-2045.html",
+      "published_date": "2026-12-06",
+      "generated_at": "2026-12-06T20:45:37.205995+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "AN",
       "title": "AutoNation, Inc. (AN) Stock Analysis: Is AN a Buy Amid Retail Sector Dynamics?",
@@ -46547,5 +46619,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-05T20:44:33.910310+00:00"
+  "market_data_as_of": "2026-12-06T20:45:37.205995+00:00"
 }

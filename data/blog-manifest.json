@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-08T03:41:03.478158+00:00",
+  "generated_at": "2026-12-08T23:39:37.818953+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in 2026?",
+      "excerpt": "Explore Alexandria Real Estate Equities (ARE) stock analysis and forecast for 2026. Assess its real estate strengths, risks, and buy potential in today's market.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 27,
+      "href": "/blog/are-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564757-1796403717949-gettyimages-2219430955-06-06-2025-natsumistudiodsc_3473.jpeg?v=1796403756&w=1920&h=1080"
+    },
+    {
+      "ticker": "HERE",
+      "title": "Here Group Ltd (HERE) Stock Analysis and Forecast: Is HERE a Buy in Leisure Products?",
+      "excerpt": "Explore an in-depth HERE stock analysis with insights on its financial health, industry position, and forecast to determine if Here Group Ltd is a smart buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 17,
+      "href": "/blog/here-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Bullish Case and Growth Catalysts in 2026",
+      "excerpt": "Explore why ON Semiconductor stock is attracting bullish sentiment in 2026, with key drivers in the semiconductor space fueling its growth potential.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 126,
+      "href": "/blog/on-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108442717-1792602818533-gettyimages-2300741308-AFP_D3Z83CV.jpeg?v=1792612420&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis and Forecast: Is AS a Buy in 2026?",
+      "excerpt": "Explore our in-depth Amer Sports Inc (AS) stock analysis covering performance, valuation, risks, and outlook to decide if AS is a buy now.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 74,
+      "href": "/blog/as-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564762-17964039532026-12-04t170410z_1012398909_rc211pa7rdmz_rtrmadp_0_usa-stocks.jpeg?v=1796404057&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is This Technology Stock a Buy Amid Bearish Sentiment?",
+      "excerpt": "Gartner, Inc. (IT) faces bearish sentiment despite its strong tech position. Explore our detailed stock analysis and see if IT is a buy in 2026.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 38,
+      "href": "/blog/it-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108119488-1742547638948-gettyimages-2153040780-dsc06121.jpeg?v=1796673130&w=1920&h=1080"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in Today\u2019s Market?",
+      "excerpt": "Explore our in-depth Alexandria Real Estate Equities (ARE) stock analysis, including valuation, industry outlook, and risks to help you decide if ARE is a buy now.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 27,
+      "href": "/blog/are-news-impact-2026-12-08-2339.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T23:39:37.818953+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "BACK",
       "title": "IMAC Holdings Inc (BACK) Stock Analysis: Is BACK a Buy in the Volatile Biotechnology Sector?",
@@ -46763,5 +46835,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-08T03:41:03.478158+00:00"
+  "market_data_as_of": "2026-12-08T23:39:37.818953+00:00"
 }

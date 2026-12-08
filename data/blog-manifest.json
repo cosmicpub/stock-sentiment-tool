@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-06T20:45:37.205995+00:00",
+  "generated_at": "2026-12-08T02:23:44.090096+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is UK a Buy in Real Estate Sector?",
+      "excerpt": "Explore our comprehensive Ucommune International Ltd stock analysis to understand if UK shares offer value amid the shifting real estate landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/uk-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "MINE",
+      "title": "Mayfair Gold Corp (MINE) Stock Analysis: Is MINE a Buy Amid Regional Mining Risks?",
+      "excerpt": "Explore Mayfair Gold Corp's latest stock outlook amid neutral sentiment and regional security threats impacting metals & mining sector stocks.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/mine-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is HIT a Buy in the Insurance Sector?",
+      "excerpt": "Explore an in-depth Health In Tech Inc (HIT) stock analysis factoring current market sentiment, sector dynamics, and recent headlines to decide if HIT is a buy today.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 15,
+      "href": "/blog/hit-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108222575-1762455192681-gettyimages-2244850883-AFP_83BB78P.jpeg?v=1775067290&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is This Textiles Giant a Buy Now?",
+      "excerpt": "Discover why Amer Sports (AS) is generating bullish investor sentiment in 2026, with key growth drivers in textiles and apparel shaping its stock forecast.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 98,
+      "href": "/blog/as-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis and Forecast: Is ON a Buy in 2026?",
+      "excerpt": "Explore ON Semiconductor's current outlook, market position, growth prospects, and risks in this detailed 2026 stock analysis to see if ON is a buy now.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 87,
+      "href": "/blog/on-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Powerhouse a Smart Buy in 2026?",
+      "excerpt": "Explore C3.ai's current valuation, growth drivers, and risks in this detailed stock analysis. Discover if AI stock is a compelling buy in today\u2019s tech landscape.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 33,
+      "href": "/blog/ai-news-impact-2026-12-08-0223.html",
+      "published_date": "2026-12-08",
+      "generated_at": "2026-12-08T02:23:44.090096+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "ON",
       "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Sector Shifts?",
@@ -46619,5 +46691,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-06T20:45:37.205995+00:00"
+  "market_data_as_of": "2026-12-08T02:23:44.090096+00:00"
 }

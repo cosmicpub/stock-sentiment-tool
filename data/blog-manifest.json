@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-08T23:39:37.818953+00:00",
+  "generated_at": "2026-12-09T00:52:38.435570+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "OR",
+      "title": "OR Royalties Inc (OR) Stock Analysis: Is Now the Time to Buy in Metals & Mining?",
+      "excerpt": "Explore our detailed OR Royalties Inc stock analysis with a snapshot of key metrics, opportunities, and risks. Find out if OR is a buy in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/or-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Stock Analysis 2026: Is BILL Holdings, Inc. a Smart Buy Now?",
+      "excerpt": "Explore our 2026 BILL Holdings stock forecast and analysis to decide if BILL is worth adding to your tech portfolio amid current market and legislative developments.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/bill-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "EU",
+      "title": "enCore Energy Corp (EU) Stock Analysis: Is EU a Buy Amid Strategic Mineral Moves?",
+      "excerpt": "Explore enCore Energy Corp's latest stock outlook as EU targets critical mineral projects and seeks to reduce China reliance. Our in-depth analysis reveals key opportunities and risks.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/eu-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Bullish Momentum?",
+      "excerpt": "Discover why ON Semiconductor's bullish outlook and solid industry positioning could make ON a compelling buy. Our detailed ON stock forecast evaluates key catalysts and risks.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 136,
+      "href": "/blog/on-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108442717-1792602818533-gettyimages-2300741308-AFP_D3Z83CV.jpeg?v=1792612420&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Competitive Textiles & Apparel Space?",
+      "excerpt": "Explore Amer Sports Inc's current market position, valuation, and growth prospects to determine if AS stock is a smart buy amid shifting industry dynamics.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 69,
+      "href": "/blog/as-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564762-17964039532026-12-04t170410z_1012398909_rc211pa7rdmz_rtrmadp_0_usa-stocks.jpeg?v=1796404057&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is This Technology Leader a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore our detailed Gartner, Inc. stock analysis, examining bearish market sentiment, valuation insights, and future outlook for investors in 2026.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 33,
+      "href": "/blog/it-news-impact-2026-12-09-0052.html",
+      "published_date": "2026-12-09",
+      "generated_at": "2026-12-09T00:52:38.435570+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108119488-1742547638948-gettyimages-2153040780-dsc06121.jpeg?v=1796673130&w=1920&h=1080"
+    },
     {
       "ticker": "ARE",
       "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in 2026?",
@@ -46835,5 +46907,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-08T23:39:37.818953+00:00"
+  "market_data_as_of": "2026-12-09T00:52:38.435570+00:00"
 }

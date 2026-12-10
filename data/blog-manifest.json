@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-09T00:52:38.435570+00:00",
+  "generated_at": "2026-12-10T03:24:34.232580+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BE",
+      "title": "Bloom Energy Corporation (BE) Stock Analysis: Is BE a Buy in Electrical Equipment Sector?",
+      "excerpt": "Explore our detailed Bloom Energy stock analysis for 2026, evaluating its current price, market sentiment, and key risks for investors in electrical equipment.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 22,
+      "href": "/blog/be-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108222786-1762472070235-gettyimages-2245403072-tdp-l-dia-rjs-7306.jpeg?v=1788365679&w=1920&h=1080"
+    },
+    {
+      "ticker": "AN",
+      "title": "AutoNation, Inc. (AN) Stock Analysis: Is AutoNation a Buy Amid Retail Sector Shifts?",
+      "excerpt": "Explore our detailed AutoNation, Inc. stock analysis to understand if this retail giant is a buy amid evolving market conditions and sector challenges.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/an-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567570-17968443182026-12-09t192123z_1724884277_rc2i4paatqz3_rtrmadp_0_usa-markets-fed.jpeg?v=1796844341&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy Amidst Rate Hikes?",
+      "excerpt": "Explore Saratoga Investment Corp (SAY) stock analysis as ECB rate hikes loom. Get a quick verdict, valuation insight, and what risks investors should watch.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/say-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AIR",
+      "title": "AAR CORP. (AIR) Stock Analysis 2026: Is AIR a Buy Amid New FAA Funding?",
+      "excerpt": "Explore AAR CORP.'s stock outlook as lawmakers push $12.5B FAA funding and aerospace tech evolves. Detailed AIR analysis and forecast for investors.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/air-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108566615-1796756851711-IMG_2718.jpg?v=1796756861&w=1920&h=1080"
+    },
+    {
+      "ticker": "STEP",
+      "title": "StepStone Group Inc. (STEP) Stock Analysis: Is STEP a Buy in Financial Services?",
+      "excerpt": "Explore StepStone Group's latest stock analysis, valuation insights, and what investors should watch in the evolving financial services sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/step-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108566658-1796758103106-gettyimages-2300368974-kbd10397_xo53xvtl.jpeg?v=1796758124&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Shifts?",
+      "excerpt": "Explore ON Semiconductor's current position in the competitive semiconductor landscape, assessing its growth potential, risks, and what investors should watch.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 104,
+      "href": "/blog/on-news-impact-2026-12-10-0324.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T03:24:34.232580+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080"
+    },
     {
       "ticker": "OR",
       "title": "OR Royalties Inc (OR) Stock Analysis: Is Now the Time to Buy in Metals & Mining?",
@@ -46907,5 +46979,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-09T00:52:38.435570+00:00"
+  "market_data_as_of": "2026-12-10T03:24:34.232580+00:00"
 }

@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-10T03:24:34.232580+00:00",
+  "generated_at": "2026-12-10T05:08:32.432522+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "HAS",
+      "title": "Hasbro (HAS) Stock Analysis: Is Hasbro a Buy Amid Neutral Market Sentiment?",
+      "excerpt": "Explore Hasbro's current market stance, financial snapshot, and key factors shaping its future. Is HAS stock positioned for growth or caution?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 21,
+      "href": "/blog/has-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567466-1796839528702-108567466-1796839369895-gettyimages-1391280691-mk2_0562_d04184ce-94be-4e54-b5e1-9cadab2dd629.jpg?v=1796839539&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Sector Headwinds?",
+      "excerpt": "Explore ON Semiconductor's latest stock analysis, industry outlook, valuation, and risks to determine whether ON stock is a buy in today's semiconductor landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 108,
+      "href": "/blog/on-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's current bearish outlook, key risks, and growth prospects in the textiles and apparel sector to determine if AS stock is a buy.",
+      "sentiment": "Bearish",
+      "score": -5,
+      "impact_score": 68,
+      "href": "/blog/as-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564525-1796391012941-108564525-1796390871514-gettyimages-2308139588-l1092271_copy_sqewo1xb.jpg?v=1796391050&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis 2026: Is This AI Software Leader a Buy Right Now?",
+      "excerpt": "Explore C3.ai's latest stock performance, industry positioning, and risks. Our 2026 analysis delves into AI market dynamics shaping this tech stock's outlook.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 33,
+      "href": "/blog/ai-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108318200-1780933801384-IMG_3873.jpeg?v=1780933999&w=1920&h=1080"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Strategic Buy in 2026?",
+      "excerpt": "Explore a comprehensive Alexandria Real Estate Equities (ARE) stock analysis, including market outlook, valuation, risks, and whether ARE is a buy in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 31,
+      "href": "/blog/are-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is Now the Time to Buy in Tech?",
+      "excerpt": "Explore BILL Holdings, Inc.'s current neutral stance, industry dynamics, and key risks. Discover whether BILL stock merits a spot in your portfolio today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 29,
+      "href": "/blog/bill-news-impact-2026-12-10-0508.html",
+      "published_date": "2026-12-10",
+      "generated_at": "2026-12-10T05:08:32.432522+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080"
+    },
     {
       "ticker": "BE",
       "title": "Bloom Energy Corporation (BE) Stock Analysis: Is BE a Buy in Electrical Equipment Sector?",
@@ -46979,5 +47051,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-10T03:24:34.232580+00:00"
+  "market_data_as_of": "2026-12-10T05:08:32.432522+00:00"
 }

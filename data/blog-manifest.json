@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-11T07:12:04.542986+00:00",
+  "generated_at": "2026-12-12T05:58:57.698180+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BACK",
+      "title": "IMAC Holdings Inc (BACK) Stock Analysis: Should Biotech Investors Consider This Penny Stock?",
+      "excerpt": "Explore IMAC Holdings Inc's (BACK) latest stock analysis, including its penny-stock valuation, biotech prospects, and key risks for investors in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 18,
+      "href": "/blog/back-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/104855894-GettyImages-827144982.jpg?v=1532563724&w=1920&h=1080"
+    },
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments, Inc. (FOUR) Stock Analysis: Is FOUR a Buy in 2026?",
+      "excerpt": "Explore Shift4 Payments' current valuation and market position. Our comprehensive FOUR stock analysis reviews growth prospects, risks, and if it\u2019s a buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/four-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108549228-1794422029822-CNBC_INVSTNG_CLB_BB_110626_1515.JPG?v=1794423061&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Navigating Bears in Textiles & Apparel for 2027",
+      "excerpt": "Explore why Amer Sports Inc (AS) stock faces bearish pressures amid inflation concerns and market headwinds in the textile and apparel sector.",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 107,
+      "href": "/blog/as-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108568252-1796914625634-261025-D-D0477-1005.jpg?v=1796914699&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy in December 2026?",
+      "excerpt": "Explore the latest ON Semiconductor Corp stock analysis for December 2026. We evaluate growth prospects, risks, and valuation to help you decide if ON is a buy now.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 63,
+      "href": "/blog/on-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108563198-1796289038105-gettyimages-2307860014-anotherday46814724_f9uxdwad.jpeg?v=1796632226&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis December 2026: Is It Time To Buy the Dip?",
+      "excerpt": "C3.ai shares have slumped amid bearish sentiment and AI sector headwinds. Our December 2026 analysis dives into risks, valuation, and outlook for investors.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 54,
+      "href": "/blog/ai-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108047432-1728933732806-gettyimages-2178405094-sg011988_0atp0a6d.jpeg?v=1796946408&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is This Technology Giant a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Gartner, Inc.'s current bearish outlook at $178.99. Analyze risks, growth potential, valuation, and whether IT stock is a smart buy in 2026.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 34,
+      "href": "/blog/it-news-impact-2026-12-12-0558.html",
+      "published_date": "2026-12-12",
+      "generated_at": "2026-12-12T05:58:57.698180+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108568432-1796925964804-Businesswoman_with_Santa_hat_and_Christmas_gift_in-858708322-Getty.jpg?v=1796926427&w=1920&h=1080"
+    },
     {
       "ticker": "UK",
       "title": "Ucommune International Ltd (UK) Stock Analysis: Is This Real Estate Play a Buy Amid Bearish Sentiment?",
@@ -47195,5 +47267,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-11T07:12:04.542986+00:00"
+  "market_data_as_of": "2026-12-12T05:58:57.698180+00:00"
 }

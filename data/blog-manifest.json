@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-12T07:08:12.022020+00:00",
+  "generated_at": "2026-12-13T04:44:18.795032+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore an in-depth Saratoga Investment Corp (SAY) stock forecast. We assess SAY's investment potential amid neutral sentiment in financial services.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 19,
+      "href": "/blog/say-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108568432-1796925964804-Businesswoman_with_Santa_hat_and_Christmas_gift_in-858708322-Getty.jpg?v=1796926427&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is This Textile Giant a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's current bearish outlook, valuation challenges, and industry positioning in our detailed AS stock analysis for savvy investors.",
+      "sentiment": "Bearish",
+      "score": -7,
+      "impact_score": 132,
+      "href": "/blog/as-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is This Semiconductor Stock a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore ON Semiconductor\u2019s current bearish outlook, key risks, valuation insights, and future prospects in this detailed stock analysis and forecast.",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 81,
+      "href": "/blog/on-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is Now the Time to Buy this Tech Innovator?",
+      "excerpt": "Explore C3.ai's latest developments, market sentiment, and valuation insights to determine if AI stock presents a compelling investment opportunity today.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 35,
+      "href": "/blog/ai-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108564761-17964039532026-12-04t170423z_1656476398_rc211pawx7g6_rtrmadp_0_usa-stocks.jpeg?v=1796404057&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis and 2026 Forecast: Is This Tech Giant a Buy?",
+      "excerpt": "Explore Gartner, Inc.'s 2026 stock outlook with deep dives into its market position, growth drivers, risks, and valuation. Discover if IT stock deserves your portfolio spot.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/it-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569716-1797034184767-gettyimages-915919322-NUP_149714_0014.jpeg?v=1797034212&w=1920&h=1080"
+    },
+    {
+      "ticker": "HAS",
+      "title": "Hasbro, Inc. (HAS) Stock Analysis: Is This Leisure Products Giant a Buy in 2026?",
+      "excerpt": "Explore Hasbro's 2026 stock forecast as we analyze its market position, valuation, growth outlook, and risks to determine if HAS is a smart addition to your portfolio.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 24,
+      "href": "/blog/has-news-impact-2026-12-13-0444.html",
+      "published_date": "2026-12-13",
+      "generated_at": "2026-12-13T04:44:18.795032+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "EU",
       "title": "enCore Energy Corp (EU) Stock Analysis and Forecast: Is EU a Buy in Energy Sector?",
@@ -47339,5 +47411,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-12T07:08:12.022020+00:00"
+  "market_data_as_of": "2026-12-13T04:44:18.795032+00:00"
 }

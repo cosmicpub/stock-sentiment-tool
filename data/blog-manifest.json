@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-13T04:44:18.795032+00:00",
+  "generated_at": "2026-12-14T03:53:05.368763+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "HE",
+      "title": "Hawaiian Electric Industries (HE) Stock Analysis 2026: Is HE a Buy Amid Utilities Sector Growth?",
+      "excerpt": "Explore our detailed Hawaiian Electric Industries stock analysis for 2026, evaluating HE's bullish momentum, valuation, risks, and long-term forecast in utilities.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 31,
+      "href": "/blog/he-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/107090828-1658244301273-NUP_198367_00757_copy.jpg?v=1698420179&w=1920&h=1080"
+    },
+    {
+      "ticker": "AN",
+      "title": "AutoNation, Inc. (AN) Stock Analysis: Is Now the Time to Buy Amid Bearish Sentiment?",
+      "excerpt": "AutoNation stock faces a bearish outlook amid market volatility. Our analysis dives into key factors shaping AN\u2019s performance and long-term prospects.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 22,
+      "href": "/blog/an-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/102943099-GettyImages-485090984.jpg?v=1440443032&w=1920&h=1080"
+    },
+    {
+      "ticker": "OUT",
+      "title": "OUTFRONT Media Inc. (OUT) Stock Analysis and Forecast: Is OUT a Buy in 2026?",
+      "excerpt": "Explore OUTFRONT Media Inc.'s current valuation, market position, and future outlook in our detailed stock analysis to decide if OUT is a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 18,
+      "href": "/blog/out-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569716-1797034184767-gettyimages-915919322-NUP_149714_0014.jpeg?v=1797034212&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is This Semiconductor Buy Worth the Risk?",
+      "excerpt": "Explore ON Semiconductor's current bearish sentiment, market position, and risks. We analyze if ON stock is a buy amid semiconductor sector challenges and opportunities.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 103,
+      "href": "/blog/on-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is It a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore the bearish outlook on Amer Sports Inc stock at $30.43. Understand key risks, valuation insights, and market factors shaping its near-term and long-term prospects.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 93,
+      "href": "/blog/as-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Leader a Buy Amid Market Uncertainty?",
+      "excerpt": "Explore C3.ai's current stock outlook, technology positioning, and risks amid AI sector volatility and macro challenges. Is AI stock a buy today?",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 41,
+      "href": "/blog/ai-news-impact-2026-12-14-0353.html",
+      "published_date": "2026-12-14",
+      "generated_at": "2026-12-14T03:53:05.368763+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080"
+    },
     {
       "ticker": "SAY",
       "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
@@ -47411,5 +47483,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-13T04:44:18.795032+00:00"
+  "market_data_as_of": "2026-12-14T03:53:05.368763+00:00"
 }

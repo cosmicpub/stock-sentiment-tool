@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-14T03:53:05.368763+00:00",
+  "generated_at": "2026-12-15T10:11:40.226676+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in the Current Banking Landscape?",
+      "excerpt": "Delve into Byline Bancorp Inc's latest performance, risks, and opportunities as we analyze whether BY stock is a smart buy for banking sector investors now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 18,
+      "href": "/blog/by-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is HIT a Buy at Current Levels?",
+      "excerpt": "Explore our in-depth HIT stock analysis covering the latest insurance industry trends, company snapshot, and whether Health In Tech Inc is a strong buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/hit-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "GOLD",
+      "title": "Gold.com Inc (GOLD) Stock Analysis and Forecast: Is GOLD a Buy Amid Dollar Strength?",
+      "excerpt": "Discover the latest Gold.com Inc stock analysis as strong dollar and rising rates push gold prices down. We assess if GOLD stock remains a smart buy in 2027.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 12,
+      "href": "/blog/gold-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108274629-1772775381971-gettyimages-1148114588-f0250608.jpeg?v=1797011080&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis 2026: Is ON a Buy in the Semiconductor Sector?",
+      "excerpt": "Explore our 2026 ON Semiconductor stock analysis covering recent performance, competitive positioning, risks, and growth outlook to determine if ON is a buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 99,
+      "href": "/blog/on-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Explore our detailed Amer Sports Inc (AS) stock forecast to see why bullish momentum and industry trends position this apparel giant as an intriguing buy.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 52,
+      "href": "/blog/as-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108452156-1792770045337-gettyimages-2301103857-APPLE_DUO.jpeg?v=1792770104&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Gartner's latest fundamentals, market position, and risks to determine if the IT stock is a worthy addition to your portfolio in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 48,
+      "href": "/blog/it-news-impact-2026-12-15-1011.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T10:11:40.226676+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569504-1797013952227-gettyimages-2184220605-getty_lakehouse_2024_10373.jpeg?v=1797013980&w=1920&h=1080"
+    },
     {
       "ticker": "HE",
       "title": "Hawaiian Electric Industries (HE) Stock Analysis 2026: Is HE a Buy Amid Utilities Sector Growth?",
@@ -47483,5 +47555,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-14T03:53:05.368763+00:00"
+  "market_data_as_of": "2026-12-15T10:11:40.226676+00:00"
 }

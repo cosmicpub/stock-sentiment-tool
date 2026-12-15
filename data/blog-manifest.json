@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-15T10:11:40.226676+00:00",
+  "generated_at": "2026-12-15T11:34:15.205387+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis and Forecast: Is UK a Buy in Real Estate?",
+      "excerpt": "Explore Ucommune International Ltd's latest stock outlook. We analyze key factors shaping UK stock price and examine if it's a solid real estate buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 44,
+      "href": "/blog/uk-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy as Semiconductor Market Evolves?",
+      "excerpt": "Explore ON Semiconductor's stock outlook amid semiconductor industry shifts, valuation insights, risks, and growth potential in this detailed analysis.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 99,
+      "href": "/blog/on-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in Textiles & Luxury Goods Sector?",
+      "excerpt": "Discover our in-depth analysis of Amer Sports Inc (AS) stock, exploring bullish trends, valuation, and growth potential in the textiles and luxury goods space.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 52,
+      "href": "/blog/as-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108452156-1792770045337-gettyimages-2301103857-APPLE_DUO.jpeg?v=1792770104&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is AI a Buy Amid a Bullish Tech Climate?",
+      "excerpt": "Explore our in-depth analysis of C3.ai, Inc. stock amid bullish sentiment and tech sector momentum as we assess if AI is a strong buy at $4.58.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 49,
+      "href": "/blog/ai-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy as Tech Sector Faces Neutral Sentiment?",
+      "excerpt": "Gartner, Inc. (IT) trading at $176.02 shows a neutral sentiment amid today's technology market dynamics. Discover the key factors shaping its outlook.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 48,
+      "href": "/blog/it-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569504-1797013952227-gettyimages-2184220605-getty_lakehouse_2024_10373.jpeg?v=1797013980&w=1920&h=1080"
+    },
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is UK a Buy in the Real Estate Sector?",
+      "excerpt": "Explore our detailed Ucommune International Ltd (UK) stock analysis with key insights, valuation metrics, and the latest market news to decide if UK is a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 44,
+      "href": "/blog/uk-news-impact-2026-12-15-1134.html",
+      "published_date": "2026-12-15",
+      "generated_at": "2026-12-15T11:34:15.205387+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "BY",
       "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in the Current Banking Landscape?",
@@ -47555,5 +47627,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-15T10:11:40.226676+00:00"
+  "market_data_as_of": "2026-12-15T11:34:15.205387+00:00"
 }

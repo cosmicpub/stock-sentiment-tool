@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:34:15.205387+00:00",
+  "generated_at": "2026-12-16T06:01:01.438869+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
@@ -47627,5 +47627,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-15T11:34:15.205387+00:00"
+  "market_data_as_of": "2026-12-16T06:01:01.438869+00:00"
 }

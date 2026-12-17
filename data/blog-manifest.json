@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-17T19:10:30.731546+00:00",
+  "generated_at": "2026-12-17T23:44:10.306261+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is This AI Tech Stock a Buy in 2026?",
+      "excerpt": "Explore C3.ai's bullish outlook amid AI sector growth, recent news, and key risks shaping its stock forecast in 2026. Is AI a smart buy now?",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 31,
+      "href": "/blog/ai-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textile & Apparel Sector?",
+      "excerpt": "Explore the latest Amer Sports Inc stock analysis with insights into financial health, market position, and growth potential in textiles and apparel.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 95,
+      "href": "/blog/as-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Sector Optimism?",
+      "excerpt": "A deep dive into ON Semiconductor's bullish momentum, industry drivers, valuation, and risks highlights why investors might consider adding ON to their portfolios now.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 95,
+      "href": "/blog/on-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This Tech Innovator a Buy in 2026?",
+      "excerpt": "Explore our in-depth analysis of C3.ai (AI) stock. Discover the bullish trends, growth catalysts, risks, and what smart investors are saying about this AI pioneer.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 31,
+      "href": "/blog/ai-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is BILL a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore BILL Holdings stock forecast with an in-depth analysis of its recent price, industry position, and risks to watch in the evolving tech sector landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 30,
+      "href": "/blog/bill-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/107045449-1649747186186-gettyimages-1390021934-vcg111376739777.jpeg?v=1694591073&w=1920&h=1080"
+    },
+    {
+      "ticker": "HAS",
+      "title": "Hasbro, Inc. (HAS) Stock Analysis: Assessing The Toy Giant's Long-Term Growth Prospects",
+      "excerpt": "Explore Hasbro's current stock outlook, business dynamics, and what investors should watch in this thorough HAS stock analysis and forecast.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 30,
+      "href": "/blog/has-news-impact-2026-12-17-2344.html",
+      "published_date": "2026-12-17",
+      "generated_at": "2026-12-17T23:44:10.306261+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108573312-1797522453422-ScoutMotors_TriplePack_BlythewoodProductionCenter.jpg?v=1797522581&w=1920&h=1080"
+    },
     {
       "ticker": "BY",
       "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy Amid a Bullish Shift?",
@@ -47987,5 +48059,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-17T19:10:30.731546+00:00"
+  "market_data_as_of": "2026-12-17T23:44:10.306261+00:00"
 }

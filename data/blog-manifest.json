@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-17T23:44:10.306261+00:00",
+  "generated_at": "2026-12-18T17:46:20.173792+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy Amid Financial Services Trends?",
+      "excerpt": "Explore Saratoga Investment Corp's current outlook, valuation, and risks to determine if SAY stock is a compelling buy in today's financial market.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 20,
+      "href": "/blog/say-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108572277-1797439381386-gettyimages-2299604673-POLAND_KGHM.jpeg?v=1797439406&w=1920&h=1080"
+    },
+    {
+      "ticker": "CAN",
+      "title": "Canaan Inc (CAN) Stock Analysis: Is This Technology Play a Buy in 2026?",
+      "excerpt": "Discover our comprehensive Canaan Inc stock forecast for 2026. We unpack key drivers, risks, and whether CAN shares offer a compelling buy in tech today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/can-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Bullish Semiconductor Sentiment?",
+      "excerpt": "Explore our detailed ON Semiconductor Corp stock analysis, including valuation insights and bullish momentum, to determine if ON stock is a timely buy in the semiconductor surge.",
+      "sentiment": "Bullish",
+      "score": 8,
+      "impact_score": 84,
+      "href": "/blog/on-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108356338-1788181104655-gettyimages-667735328-_mg_5102.jpeg?v=1788181165&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is This Apparel Giant a Smart Buy Today?",
+      "excerpt": "Discover a detailed 2026 stock analysis for Amer Sports Inc (AS) in the textiles and apparel sector. Explore key growth factors, risks, valuation, and outlook to decide if AS is a buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 81,
+      "href": "/blog/as-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108572498-1797450799350-gettyimages-2284294105-a7404054.jpeg?v=1797450870&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis and Forecast: Is Now the Time to Buy in 2026?",
+      "excerpt": "Explore our detailed C3.ai stock analysis with insights on AI sector growth, competitive landscape, risks, and why AI shares are drawing bullish attention now.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 37,
+      "href": "/blog/ai-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy in Today\u2019s Tech Landscape?",
+      "excerpt": "Explore our in-depth Gartner, Inc. stock analysis, assessing valuation, growth outlook, and key risks to help you decide if IT is a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 31,
+      "href": "/blog/it-news-impact-2026-12-18-1746.html",
+      "published_date": "2026-12-18",
+      "generated_at": "2026-12-18T17:46:20.173792+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080"
+    },
     {
       "ticker": "AI",
       "title": "C3.ai, Inc. (AI) Stock Analysis: Is This AI Tech Stock a Buy in 2026?",
@@ -48059,5 +48131,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-17T23:44:10.306261+00:00"
+  "market_data_as_of": "2026-12-18T17:46:20.173792+00:00"
 }

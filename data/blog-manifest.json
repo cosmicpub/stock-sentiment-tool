@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-19T17:13:09.924112+00:00",
+  "generated_at": "2026-12-20T17:25:46.844826+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "SOME",
+      "title": "Somerset Trust Holding Co (SOME) Stock Analysis: Is It a Buy in Banking Sector?",
+      "excerpt": "Dive into our Somerset Trust Holding Co stock analysis for key insights on valuation, risks, and growth prospects to determine if SOME is a smart bank stock buy.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 22,
+      "href": "/blog/some-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108572495-1797450775968-gettyimages-2207125133-20250324nike3kl.jpeg?v=1797450972&w=1920&h=1080"
+    },
+    {
+      "ticker": "SIX",
+      "title": "Six Flags Entertainment Corp (SIX) Stock Analysis: Is SIX a Buy in 2026?",
+      "excerpt": "Explore our latest Six Flags stock analysis to uncover whether SIX is a buy amid the shifting leisure industry landscape in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/six-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108573791-1797539275219-gettyimages-2282610254-dsc03018.jpeg?v=1797539284&w=1920&h=1080"
+    },
+    {
+      "ticker": "YOU",
+      "title": "CLEAR Secure, Inc. (YOU) Stock Analysis: Is NOW the Time to Buy this Tech Innovator?",
+      "excerpt": "Explore CLEAR Secure's 2026 outlook in this in-depth YOU stock analysis. Discover growth prospects, risks, and valuation insights for savvy investors.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 12,
+      "href": "/blog/you-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Market Dynamics?",
+      "excerpt": "Explore ON Semiconductor's latest stock analysis, industry outlook, and valuation insights to understand if ON is a smart buy in today's semiconductor landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 95,
+      "href": "/blog/on-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Neutral Sentiment in Textiles & Apparel",
+      "excerpt": "Explore Amer Sports Inc's current valuation, industry position, and what neutral market sentiment means for investors looking at AS stock in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 66,
+      "href": "/blog/as-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "SAY Stock Analysis: Why Saratoga Investment Corp Could Be a Smart Buy in 2026",
+      "excerpt": "Explore our in-depth Saratoga Investment Corp (SAY) stock analysis, highlighting bullish factors, valuation insights, and key risks shaping its 2026 outlook.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 58,
+      "href": "/blog/say-news-impact-2026-12-20-1725.html",
+      "published_date": "2026-12-20",
+      "generated_at": "2026-12-20T17:25:46.844826+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108572559-1797454397037-261214_AI_TOYS.png?v=1797454542&w=1920&h=1080"
+    },
     {
       "ticker": "OUT",
       "title": "OUTFRONT Media Inc. (OUT) Stock Analysis: Is OUT a Buy in 2026?",
@@ -48347,5 +48419,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-19T17:13:09.924112+00:00"
+  "market_data_as_of": "2026-12-20T17:25:46.844826+00:00"
 }

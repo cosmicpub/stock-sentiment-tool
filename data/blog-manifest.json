@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-21T21:12:01.919420+00:00",
+  "generated_at": "2026-12-21T22:09:51.426664+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is BILL a Smart Buy Amid Regulatory Shifts?",
+      "excerpt": "Delve into BILL Holdings, Inc.'s latest performance, regulatory impacts, and future outlook to uncover whether BILL stock is a compelling buy or a cautious hold.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/bill-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Analyze Amer Sports Inc (AS) stock's current neutral stance, market factors, and future outlook in the textiles and apparel industry as of December 2026.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 82,
+      "href": "/blog/as-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108294165-1776711315824-gettyimages-2272259531-cs016176_wrflf7fz.jpeg?v=1776711336&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy in the Semiconductor Boom?",
+      "excerpt": "Discover why ON Semiconductor's bullish outlook and industry tailwinds make it a compelling buy, along with key risks and long-term growth potential.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 59,
+      "href": "/blog/on-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is Now the Time to Buy This Tech Research Leader?",
+      "excerpt": "Explore Gartner, Inc. (IT) stock forecast as we break down its market position, recent news impacts, valuation, and investment risks in this detailed analysis.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 52,
+      "href": "/blog/it-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Leader a Buy Despite Bearish Sentiment?",
+      "excerpt": "Explore the current bearish outlook on C3.ai stock, key risks, and what investors should watch. Is AI stock a buying opportunity amid tech sector challenges?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 34,
+      "href": "/blog/ai-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is HIT a Buy in the Insurance Sector?",
+      "excerpt": "Dive into our detailed Health In Tech Inc (HIT) stock analysis to understand its current valuation, industry position, and whether it's a buy for investors navigating the insurance sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 30,
+      "href": "/blog/hit-news-impact-2026-12-21-2209.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T22:09:51.426664+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "FOUR",
       "title": "Shift4 Payments (FOUR) Stock Analysis 2026: Is FOUR a Buy Amid Bearish Sentiment?",
@@ -48491,5 +48563,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-21T21:12:01.919420+00:00"
+  "market_data_as_of": "2026-12-21T22:09:51.426664+00:00"
 }

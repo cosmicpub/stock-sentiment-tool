@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-20T17:25:46.844826+00:00",
+  "generated_at": "2026-12-21T21:12:01.919420+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis 2026: Is FOUR a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Shift4 Payments' current bearish outlook, recent price action at $41.03, and whether FOUR stock offers a buying opportunity in 2026 as financial services face challenges.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 21,
+      "href": "/blog/four-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
+    },
+    {
+      "ticker": "DRUG",
+      "title": "Bright Minds Biosciences (DRUG) Stock Analysis: Is It a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore the bearish outlook on Bright Minds Biosciences (DRUG) stock, with analysis on recent biotech trends, financials, and what investors should watch.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 17,
+      "href": "/blog/drug-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS Stock a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore our comprehensive Amer Sports Inc (AS) stock analysis for 2026, assessing valuation, risks, and growth prospects to determine if AS stock deserves a spot in your portfolio.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 72,
+      "href": "/blog/as-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108294165-1776711315824-gettyimages-2272259531-cs016176_wrflf7fz.jpeg?v=1776711336&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Headwinds?",
+      "excerpt": "Explore ON Semiconductor's growth prospects, valuation, and risks in a volatile semiconductor market. Our detailed analysis helps investors decide if ON is a buy today.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 57,
+      "href": "/blog/on-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is This Technology Leader a Buy Right Now?",
+      "excerpt": "Explore Gartner's latest stock analysis. We break down its financial health, growth prospects, risks, and whether IT stock is a smart buy in today's tech landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 48,
+      "href": "/blog/it-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Leader a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore our in-depth C3.ai stock analysis as we examine the bearish outlook, valuation, and long-term prospects for this technology company in AI.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 34,
+      "href": "/blog/ai-news-impact-2026-12-21-2112.html",
+      "published_date": "2026-12-21",
+      "generated_at": "2026-12-21T21:12:01.919420+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "SOME",
       "title": "Somerset Trust Holding Co (SOME) Stock Analysis: Is It a Buy in Banking Sector?",
@@ -48419,5 +48491,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-20T17:25:46.844826+00:00"
+  "market_data_as_of": "2026-12-21T21:12:01.919420+00:00"
 }

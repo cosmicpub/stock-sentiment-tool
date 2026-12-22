@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-22T19:30:48.474567+00:00",
+  "generated_at": "2026-12-22T20:28:32.933349+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is This Semiconductor Leader a Buy in 2026?",
+      "excerpt": "Explore ON Semiconductor's bullish outlook amid chip export tensions and evolving industry trends. Detailed analysis on why ON stock could be a key semiconductor buy.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 101,
+      "href": "/blog/on-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576277-1797955562089-gettyimages-2309405711-AA_15122026_3087677.jpeg?v=1797955593&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy Amid Neutral Market Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's current market position, financial outlook, and key risk factors influencing AS stock as of December 2026.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 68,
+      "href": "/blog/as-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is This AI Play Worth Buying Amid Bearish Sentiment?",
+      "excerpt": "Explore a detailed analysis of C3.ai, Inc. (AI) stock, assessing the bearish market mood, valuation challenges, industry competition, and future prospects for potential investors.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 52,
+      "href": "/blog/ai-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575509-1797867666096-gettyimages-2311042749-anotherday52817475_hrnqpwo7.jpeg?v=1797867722&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp (BY) Stock Analysis: Is BY a Buy Amid Banking Sector Stability?",
+      "excerpt": "Explore Byline Bancorp Inc's (BY) current stock outlook, banking industry positioning, valuation insights, and potential risks in our detailed analysis.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 23,
+      "href": "/blog/by-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576241-1797953420316-still6.png?v=1797953472&w=1920&h=1080"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is This Undervalued Insurance Stock a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore why Health In Tech Inc (HIT) trades at $0.37 with a bearish outlook, and uncover the key risks and opportunities shaping its insurance sector future.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 22,
+      "href": "/blog/hit-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is UK a Strong Buy in Real Estate?",
+      "excerpt": "Discover why Ucommune International Ltd (ticker: UK) is garnering bullish sentiment despite economic headwinds. Our detailed stock forecast breaks down key factors.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 22,
+      "href": "/blog/uk-news-impact-2026-12-22-2028.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T20:28:32.933349+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "UK",
       "title": "Ucommune International Ltd (UK) Stock Analysis: Is This Real Estate Stock a Buy in 2026?",
@@ -48635,5 +48707,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-22T19:30:48.474567+00:00"
+  "market_data_as_of": "2026-12-22T20:28:32.933349+00:00"
 }

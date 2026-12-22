@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-21T22:09:51.426664+00:00",
+  "generated_at": "2026-12-22T19:30:48.474567+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is This Real Estate Stock a Buy in 2026?",
+      "excerpt": "Explore an in-depth analysis of Ucommune International Ltd (UK) stock, including its bullish outlook, market position, valuation insights, and risks for investors in 2026.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 22,
+      "href": "/blog/uk-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Export Controls?",
+      "excerpt": "Analyzing ON Semiconductor's growth potential amidst tightening US chip export controls and geopolitical risks. Discover if ON stock is a buy now.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 91,
+      "href": "/blog/on-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576277-1797955562089-gettyimages-2309405711-AA_15122026_3087677.jpeg?v=1797955593&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Explore a detailed analysis of Amer Sports Inc (AS) including recent market moves, risks, and growth prospects to decide if AS stock is a smart buy today.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 68,
+      "href": "/blog/as-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is This AI Tech Stock A Risky Bet in 2027?",
+      "excerpt": "Explore why bearish sentiment surrounds C3.ai (AI) amid AI regulation, market headwinds, and sector challenges. Is AI stock a buy or a caution?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 48,
+      "href": "/blog/ai-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/105442210-1536596406700_95a4143.jpg?v=1571919091&w=1920&h=1080"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy Amid Neutral Sentiment?",
+      "excerpt": "Discover our in-depth Byline Bancorp Inc stock analysis covering current valuation, risks, and outlook amid neutral market sentiment. Is BY a buy?",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 23,
+      "href": "/blog/by-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576241-1797953420316-still6.png?v=1797953472&w=1920&h=1080"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is HIT a Buy Amid Recent Bearish Sentiment?",
+      "excerpt": "Explore Health In Tech Inc (HIT) stock analysis highlighting bearish sentiment, key risks in insurance sector, and outlook on whether HIT presents a buying opportunity.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 22,
+      "href": "/blog/hit-news-impact-2026-12-22-1930.html",
+      "published_date": "2026-12-22",
+      "generated_at": "2026-12-22T19:30:48.474567+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "BILL",
       "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is BILL a Smart Buy Amid Regulatory Shifts?",
@@ -48563,5 +48635,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-21T22:09:51.426664+00:00"
+  "market_data_as_of": "2026-12-22T19:30:48.474567+00:00"
 }

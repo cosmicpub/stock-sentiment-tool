@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-22T20:28:32.933349+00:00",
+  "generated_at": "2026-12-23T00:38:10.842748+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "PM",
+      "title": "Philip Morris International (PM) Stock Analysis 2026: Is PM a Buy Amid Industry Challenges?",
+      "excerpt": "Explore Philip Morris International's current stock outlook, growth prospects, and key risks in this detailed 2026 analysis to decide if PM is a smart buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/pm-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is This Textiles & Apparel Player a Buy in 2026?",
+      "excerpt": "Reviewing Amer Sports Inc stock\u2019s bearish signals, competitive environment, and growth outlook in the textiles and apparel industry for 2026 investors.",
+      "sentiment": "Bearish",
+      "score": -4,
+      "impact_score": 88,
+      "href": "/blog/as-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis 2026: Is ON a Smart Buy Amid Semiconductor Shifts?",
+      "excerpt": "Explore ON Semiconductor's bullish outlook driven by industry trends and geopolitical factors, with key risks and growth potential detailed.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 86,
+      "href": "/blog/on-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576277-1797955562089-gettyimages-2309405711-AA_15122026_3087677.jpeg?v=1797955593&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is It a Buy Amid Bearish Sentiment in 2026?",
+      "excerpt": "C3.ai (AI) faces bearish pressures despite AI industry growth. Our deep dive reveals risks, valuation, and outlook for investors eyeing this technology stock.",
+      "sentiment": "Bearish",
+      "score": -4,
+      "impact_score": 64,
+      "href": "/blog/ai-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575509-1797867666096-gettyimages-2311042749-anotherday52817475_hrnqpwo7.jpeg?v=1797867722&w=1920&h=1080"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is This Insurance Sector Underdog a Buy in 2026?",
+      "excerpt": "Explore the bearish sentiment weighing on Health In Tech Inc (HIT) stock amid insurance industry challenges and geopolitical risks. Is HIT a value buy?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 32,
+      "href": "/blog/hit-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore Saratoga Investment Corp's current valuation, market position, and growth prospects in our detailed SAY stock analysis and see if it\u2019s a buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/say-news-impact-2026-12-23-0038.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T00:38:10.842748+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "ON",
       "title": "ON Semiconductor Corp (ON) Stock Analysis: Is This Semiconductor Leader a Buy in 2026?",
@@ -48707,5 +48779,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-22T20:28:32.933349+00:00"
+  "market_data_as_of": "2026-12-23T00:38:10.842748+00:00"
 }

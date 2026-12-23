@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-23T19:11:31.787759+00:00",
+  "generated_at": "2026-12-23T20:02:42.549164+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis: Is FOUR a Buy in Financial Services?",
+      "excerpt": "Explore Shift4 Payments' latest outlook amid evolving payment trends and market conditions. Our analysis evaluates FOUR's growth potential and risks in 2026.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 20,
+      "href": "/blog/four-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is It Time to Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's current bearish outlook at $30.64. Discover key risks, valuation insights, and whether AS stock still offers upside potential in textiles and apparel.",
+      "sentiment": "Bearish",
+      "score": -5,
+      "impact_score": 93,
+      "href": "/blog/as-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Shifts?",
+      "excerpt": "Explore ON Semiconductor Corp's latest performance, market outlook, and key factors shaping its stock forecast in the dynamic semiconductor sector.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 61,
+      "href": "/blog/on-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This Technology Play a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore a detailed analysis of C3.ai stock as bearish sentiment weighs heavily. Discover the key risks, valuation factors, and outlook for AI shares in 2026.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 58,
+      "href": "/blog/ai-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080"
+    },
+    {
+      "ticker": "HIT",
+      "title": "Health In Tech Inc (HIT) Stock Analysis: Is HIT a Buy Amidst Industry Challenges?",
+      "excerpt": "Explore our detailed HIT stock analysis to understand if Health In Tech Inc offers a compelling buy opportunity in the current insurance landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/hit-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is UK a Buy in Real Estate Sector?",
+      "excerpt": "Explore Ucommune International Ltd's latest stock analysis. We evaluate UK\u2019s market position, growth prospects, and whether it\u2019s a smart buy in real estate now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/uk-news-impact-2026-12-23-2002.html",
+      "published_date": "2026-12-23",
+      "generated_at": "2026-12-23T20:02:42.549164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "ARE",
       "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy for 2027?",
@@ -48851,5 +48923,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-23T19:11:31.787759+00:00"
+  "market_data_as_of": "2026-12-23T20:02:42.549164+00:00"
 }

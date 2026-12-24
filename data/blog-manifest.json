@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-24T00:35:54.519471+00:00",
+  "generated_at": "2026-12-24T20:05:44.454471+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "META",
+      "title": "META Stock Analysis: Is Meta Platforms Inc. a Buy Amid AI Push and Privacy Concerns?",
+      "excerpt": "Meta Platforms balances innovation and regulatory hurdles with AI expansion and smart glasses privacy issues. Discover if META is a buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 17,
+      "href": "/blog/meta-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108029121-1725466612391-gettyimages-2126124799-cros-notitle240402_npyDd.jpeg?v=1753906816&w=1920&h=1080"
+    },
+    {
+      "ticker": "HAS",
+      "title": "Hasbro (HAS) Stock Analysis and Forecast: Is It a Buy in 2026?",
+      "excerpt": "Explore Hasbro's 2026 outlook with detailed stock analysis, growth prospects, and key risks. Discover if HAS is a smart buy in the competitive leisure products sector.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 15,
+      "href": "/blog/has-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108268450-1771854657817-gettyimages-526243022-img_6011.jpeg?v=1776098442&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy in Textiles & Apparel?",
+      "excerpt": "Reviewing Amer Sports Inc (AS) stock amidst industry trends, valuation, and risks. Discover if AS shares are poised for growth or caution in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 92,
+      "href": "/blog/as-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy in 2027?",
+      "excerpt": "Explore our detailed ON Semiconductor stock analysis, including growth prospects, risks, valuation, and why ON could be a compelling buy for semiconductor investors.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 50,
+      "href": "/blog/on-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is the Technology Firm a Buy Amid Bearish Sentiment?",
+      "excerpt": "C3.ai faces challenges with bearish sentiment and competitive pressures in AI. Discover whether AI stock is a buying opportunity now or a risk to avoid.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 39,
+      "href": "/blog/ai-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080"
+    },
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis: Is FOUR a Buy Amid Neutral Sentiment in Financial Services?",
+      "excerpt": "Analyze Shift4 Payments (FOUR) stock forecast amid stable pricing and sector-neutral sentiment. Discover key factors influencing FOUR's short- and long-term outlook.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 21,
+      "href": "/blog/four-news-impact-2026-12-24-2005.html",
+      "published_date": "2026-12-24",
+      "generated_at": "2026-12-24T20:05:44.454471+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "IT",
       "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is This Tech Leader a Buy Amid Neutral Sentiment?",
@@ -48995,5 +49067,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-24T00:35:54.519471+00:00"
+  "market_data_as_of": "2026-12-24T20:05:44.454471+00:00"
 }

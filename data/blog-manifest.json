@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-25T00:29:00.608039+00:00",
+  "generated_at": "2026-12-25T18:53:24.205104+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "RARE",
+      "title": "Ultragenyx Pharmaceutical Inc. (RARE) Stock Analysis: Is RARE a Buy in December 2026?",
+      "excerpt": "Dive into our latest Ultragenyx (RARE) stock analysis for December 2026, evaluating biotech growth, market sentiment, risks, and opportunities for investors.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/rare-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "MINE",
+      "title": "Mayfair Gold Corp (MINE) Stock Analysis: Is MINE a Buy Amid Metals & Mining Sector Challenges?",
+      "excerpt": "Explore Mayfair Gold Corp (MINE) stock analysis covering recent industry events, financial outlook, and key risks to assess if MINE is a buying opportunity today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/mine-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Strong Buy in the Semiconductor Sector?",
+      "excerpt": "Dive into ON Semiconductor's latest performance, bullish outlook, and key risks to determine if ON stock is a smart buy in 2026's tech-driven market.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 78,
+      "href": "/blog/on-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Smart Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's latest stock performance, industry positioning, and key risks. Our detailed AS stock analysis evaluates whether it\u2019s a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 62,
+      "href": "/blog/as-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Smart Buy in 2026?",
+      "excerpt": "Explore Saratoga Investment Corp's latest stock analysis, valuation insights, and market outlook to determine if SAY is positioned for growth or caution in 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 29,
+      "href": "/blog/say-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is BILL a Buy in 2026?",
+      "excerpt": "Explore BILL Holdings, Inc.'s technology sector outlook with our detailed 2026 stock forecast, valuation insights, and risk factors to watch in this in-depth analysis.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/bill-news-impact-2026-12-25-1853.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T18:53:24.205104+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "AS",
       "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Bullish Sentiment?",
@@ -49139,5 +49211,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-25T00:29:00.608039+00:00"
+  "market_data_as_of": "2026-12-25T18:53:24.205104+00:00"
 }

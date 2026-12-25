@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-24T20:05:44.454471+00:00",
+  "generated_at": "2026-12-25T00:29:00.608039+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amid Bullish Sentiment?",
+      "excerpt": "Discover the latest insights on Amer Sports Inc (AS) stock with a bullish outlook, key industry factors, and what investors should watch heading into 2027.",
+      "sentiment": "Bullish",
+      "score": 4,
+      "impact_score": 75,
+      "href": "/blog/as-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Buy Amid Bullish Sentiment in Semiconductors?",
+      "excerpt": "Explore the latest ON Semiconductor stock forecast, insights into its bullish momentum, competitive positioning, and what investors should watch in 2027.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 58,
+      "href": "/blog/on-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is It a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore BILL Holdings, Inc.'s latest stock analysis covering its current valuation, industry stance, risks, and growth outlook to determine if it's a buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/bill-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is This AI Technology Stock a Buy in 2026?",
+      "excerpt": "Explore C3.ai's current market position and growth potential as it navigates a crowded AI tech landscape. Discover if AI stock offers value now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 23,
+      "href": "/blog/ai-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080"
+    },
+    {
+      "ticker": "UK",
+      "title": "Ucommune International Ltd (UK) Stock Analysis: Is UK a Buy Amid Real Estate Sector Rally?",
+      "excerpt": "Explore our detailed Ucommune International Ltd (UK) stock analysis, highlighting bullish trends, risks, and opportunities within the real estate sector as of December 2026.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 22,
+      "href": "/blog/uk-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Smart Buy in Financial Services?",
+      "excerpt": "Explore Saratoga Investment Corp's latest performance, risks, and potential in our detailed SAY stock analysis to decide if it's a timely buy in financial services.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 19,
+      "href": "/blog/say-news-impact-2026-12-25-0029.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T00:29:00.608039+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
+    },
     {
       "ticker": "META",
       "title": "META Stock Analysis: Is Meta Platforms Inc. a Buy Amid AI Push and Privacy Concerns?",
@@ -49067,5 +49139,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-24T20:05:44.454471+00:00"
+  "market_data_as_of": "2026-12-25T00:29:00.608039+00:00"
 }

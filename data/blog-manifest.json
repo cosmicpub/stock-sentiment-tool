@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-25T18:53:24.205104+00:00",
+  "generated_at": "2026-12-25T19:58:46.766176+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "SIX",
+      "title": "Is Six Flags Entertainment Corp (SIX) a Buy? Comprehensive Stock Analysis & Forecast",
+      "excerpt": "Explore key drivers behind Six Flags Entertainment Corp's bullish outlook in the leisure sector. Our detailed SIX stock analysis offers insights into risks, valuation, and growth prospects.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 17,
+      "href": "/blog/six-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Growth?",
+      "excerpt": "A detailed ON Semiconductor stock analysis highlighting bullish trends, growth drivers, valuation, and key risks for investors eyeing semiconductor gains.",
+      "sentiment": "Bullish",
+      "score": 5,
+      "impact_score": 78,
+      "href": "/blog/on-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Explore our detailed Amer Sports Inc stock analysis revealing the stock's outlook, valuation, and risks in the evolving textiles and apparel industry landscape.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 62,
+      "href": "/blog/as-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore Saratoga Investment Corp's latest stock dynamics, valuation, and risks to decide if SAY is a compelling buy in the financial sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 24,
+      "href": "/blog/say-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
+    },
+    {
+      "ticker": "META",
+      "title": "META Stock Analysis: Is Meta Platforms, Inc. a Buy Amid Privacy Setbacks and AI Race?",
+      "excerpt": "Analyze META stock forecast as Meta faces smart glasses bans yet leads AI voice innovation. Discover key catalysts, risks, and investment insights in this in-depth review.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 18,
+      "href": "/blog/meta-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108029121-1725466612391-gettyimages-2126124799-cros-notitle240402_npyDd.jpeg?v=1753906816&w=1920&h=1080"
+    },
+    {
+      "ticker": "SIX",
+      "title": "Six Flags Entertainment Corp (SIX) Stock Analysis: Is It a Buy in 2026?",
+      "excerpt": "Explore Six Flags Entertainment Corp's 2026 outlook, key growth drivers, risks, and valuation to decide if SIX stock is a smart investment now.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 17,
+      "href": "/blog/six-news-impact-2026-12-25-1958.html",
+      "published_date": "2026-12-25",
+      "generated_at": "2026-12-25T19:58:46.766176+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "RARE",
       "title": "Ultragenyx Pharmaceutical Inc. (RARE) Stock Analysis: Is RARE a Buy in December 2026?",
@@ -49211,5 +49283,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-25T18:53:24.205104+00:00"
+  "market_data_as_of": "2026-12-25T19:58:46.766176+00:00"
 }

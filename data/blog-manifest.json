@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-26T00:21:12.566164+00:00",
+  "generated_at": "2026-12-26T17:46:31.816841+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Neutral Sentiment, But Solid Banking Fundamentals",
+      "excerpt": "Byline Bancorp shares at $33.56 show a neutral market sentiment. We dive into BY\u2019s banking fundamentals, risks, and growth outlook to help investors decide if it's a buy.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/by-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is This Technology Leader a Buy Now?",
+      "excerpt": "Explore our in-depth Gartner, Inc. (IT) stock analysis for 2026, weighing current valuation, industry trends, and key risks to decide if it's a buy today.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 15,
+      "href": "/blog/it-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108268450-1771854657817-gettyimages-526243022-img_6011.jpeg?v=1776098442&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Strong Buy in the Semiconductor Sector?",
+      "excerpt": "Explore our latest ON Semiconductor Corp stock analysis to uncover growth drivers, risks, and whether ON is a buy amidst semiconductor industry shifts.",
+      "sentiment": "Bullish",
+      "score": 4,
+      "impact_score": 110,
+      "href": "/blog/on-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy Amid Industry Headwinds?",
+      "excerpt": "Explore Amer Sports Inc's (AS) current position in textiles and apparel. We assess its stock outlook, risks, and growth prospects in today's market context.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 64,
+      "href": "/blog/as-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy Amid Financial Sector Neutral Sentiment?",
+      "excerpt": "Explore Saratoga Investment Corp's current valuation, sector positioning, and growth prospects in our detailed SAY stock analysis for December 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/say-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "RARE",
+      "title": "Ultragenyx Pharmaceutical Inc. (RARE) Stock Analysis: Is RARE a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Ultragenyx Pharmaceutical's current standing in the biotech sector with a detailed RARE stock analysis, examining risks, opportunities, and forecasts.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/rare-news-impact-2026-12-26-1746.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T17:46:31.816841+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "PM",
       "title": "Philip Morris International (PM) Stock Analysis: Is Now the Time to Buy or Hold?",
@@ -49355,5 +49427,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-26T00:21:12.566164+00:00"
+  "market_data_as_of": "2026-12-26T17:46:31.816841+00:00"
 }

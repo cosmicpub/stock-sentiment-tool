@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-25T19:58:46.766176+00:00",
+  "generated_at": "2026-12-26T00:21:12.566164+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "PM",
+      "title": "Philip Morris International (PM) Stock Analysis: Is Now the Time to Buy or Hold?",
+      "excerpt": "Discover why Philip Morris International's bearish sentiment at $184.37 signals caution amid tobacco industry challenges. We dissect the risks and outlook.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 17,
+      "href": "/blog/pm-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "FIVE",
+      "title": "Five Below, Inc (FIVE) Stock Analysis: Is This Retailer a Buy in 2026?",
+      "excerpt": "Discover the latest Five Below, Inc (FIVE) stock analysis for 2026. We explore key growth drivers, risks, and whether this retail stock should be on your watchlist.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/five-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp Stock Analysis: Is ON a Buy Amid Semiconductor Sector Optimism?",
+      "excerpt": "Explore ON Semiconductor Corp's growth potential, valuation, and risks in our in-depth stock analysis to decide if ON stock is a compelling buy now.",
+      "sentiment": "Bullish",
+      "score": 3,
+      "impact_score": 76,
+      "href": "/blog/on-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108527176-17939032652026-10-17t100023z_1329003188_rc2a4oa0c6jm_rtrmadp_0_ukraine-crisis-trump-zelenskiy.jpeg?v=1793903288&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy Amid Bullish Sentiment?",
+      "excerpt": "Explore our detailed Amer Sports Inc stock analysis as AS shows promising growth in textiles and apparel. Weigh the bullish outlook and key risks in 2026.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 55,
+      "href": "/blog/as-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in 2026?",
+      "excerpt": "We assess Saratoga Investment Corp\u2019s (SAY) current valuation, portfolio outlook, and risks to provide a clear answer on whether SAY stock is a buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 29,
+      "href": "/blog/say-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
+    },
+    {
+      "ticker": "BILL",
+      "title": "BILL Holdings, Inc. (BILL) Stock Analysis: Is It a Smart Technology Buy in 2026?",
+      "excerpt": "Explore BILL Holdings' 2026 outlook amid tech sector shifts, geopolitical risks, and evolving market dynamics to decide if BILL stock is a compelling buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/bill-news-impact-2026-12-26-0021.html",
+      "published_date": "2026-12-26",
+      "generated_at": "2026-12-26T00:21:12.566164+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "SIX",
       "title": "Is Six Flags Entertainment Corp (SIX) a Buy? Comprehensive Stock Analysis & Forecast",
@@ -49283,5 +49355,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-25T19:58:46.766176+00:00"
+  "market_data_as_of": "2026-12-26T00:21:12.566164+00:00"
 }

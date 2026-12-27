@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-26T17:46:31.816841+00:00",
+  "generated_at": "2026-12-27T18:09:05.045363+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Growth?",
+      "excerpt": "ON Semiconductor stock shows bullish momentum driven by strong industry demand and robust product innovation. Here's our detailed ON stock forecast.",
+      "sentiment": "Bullish",
+      "score": 2,
+      "impact_score": 83,
+      "href": "/blog/on-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108280515-17739488232026-02-02t143952z_1938667201_rc2pdjapww51_rtrmadp_0_iran-crisis-diplomacy.jpeg?v=1773948881&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy Amidst Bearish Sentiment?",
+      "excerpt": "Explore a detailed Amer Sports Inc stock analysis. Despite current bearish sentiment and geopolitical concerns, understand key risks and opportunities before deciding if AS is a buy.",
+      "sentiment": "Bearish",
+      "score": -6,
+      "impact_score": 60,
+      "href": "/blog/as-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+    },
+    {
+      "ticker": "PM",
+      "title": "Philip Morris International (PM) Stock Analysis: Bearish Sentiment Clouds Tobacco Giant's Outlook",
+      "excerpt": "Philip Morris International faces bearish market sentiment despite stable fundamentals. Explore risks, valuation, and what investors need to know.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 22,
+      "href": "/blog/pm-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy Amid Neutral Market Sentiment?",
+      "excerpt": "Explore Gartner, Inc. (IT) stock with our in-depth analysis covering valuation, competitive positioning, and risks. Is IT a buy in today's tech landscape?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/it-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore Saratoga Investment Corp's current financial outlook, key metrics, and market position. Discover if SAY stock is a buy amid a neutral market environment.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/say-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis and Forecast: Is AI a Buy Amid Market Neutrality?",
+      "excerpt": "Explore C3.ai's current stock dynamics, industry positioning, and future outlook. Discover whether AI stock is a strong buy or faces challenges ahead.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/ai-news-impact-2026-12-27-1809.html",
+      "published_date": "2026-12-27",
+      "generated_at": "2026-12-27T18:09:05.045363+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "BY",
       "title": "Byline Bancorp Inc (BY) Stock Analysis: Neutral Sentiment, But Solid Banking Fundamentals",
@@ -49427,5 +49499,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-26T17:46:31.816841+00:00"
+  "market_data_as_of": "2026-12-27T18:09:05.045363+00:00"
 }

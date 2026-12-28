@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-27T18:09:05.045363+00:00",
+  "generated_at": "2026-12-28T22:48:53.630857+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is It A Buy Amid Real Estate Market Headwinds?",
+      "excerpt": "Explore our Alexandria Real Estate Equities (ARE) stock analysis examining its resilience, risks, and outlook in today's challenging real estate climate.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 21,
+      "href": "/blog/are-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560266-1795803602408-gettyimages-2305797078-261121_tohomes_111.jpeg?v=1795803714&w=1920&h=1080"
+    },
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis: Is FOUR a Buy at $42.28 in 2026?",
+      "excerpt": "Analyzing Shift4 Payments' latest financials, market position, and growth prospects to help investors decide if FOUR stock is worth buying now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/four-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BE",
+      "title": "Bloom Energy Corporation (BE) Stock Analysis: Is BE a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore Bloom Energy's current positioning in the electrical equipment sector with this in-depth BE stock analysis, uncovering growth prospects and risks.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/be-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108447198-1792682617727-gettyimages-2301325670-3h4a7040_ez6x7ery.jpeg?v=1792682661&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor (ON) Stock Analysis: Why the Current Bearish Sentiment Matters",
+      "excerpt": "Discover why ON Semiconductor's stock faces bearish pressure amid semiconductor industry challenges and global uncertainty. Is ON a buy now or later?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 96,
+      "href": "/blog/on-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108534994-1794002033786-gettyimages-2303376025-US_STOCKS.jpeg?v=1794261179&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is This Apparel Stock Worth Buying Amid Bearish Sentiment?",
+      "excerpt": "Explore Amer Sports Inc's current challenges and opportunities in the textiles and apparel sector. Our detailed AS stock analysis evaluates if now is the time to buy.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 57,
+      "href": "/blog/as-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy Amid Neutral Market Sentiment?",
+      "excerpt": "Explore Gartner, Inc.'s current stock outlook with an in-depth analysis of its market position, risks, and growth prospects amid a neutral market environment.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 33,
+      "href": "/blog/it-news-impact-2026-12-28-2248.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T22:48:53.630857+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "ON",
       "title": "ON Semiconductor (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Industry Growth?",
@@ -49499,5 +49571,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-27T18:09:05.045363+00:00"
+  "market_data_as_of": "2026-12-28T22:48:53.630857+00:00"
 }

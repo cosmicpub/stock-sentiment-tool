@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-28T22:48:53.630857+00:00",
+  "generated_at": "2026-12-28T23:53:40.049622+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Semiconductor Sector Shifts?",
+      "excerpt": "Dive into ON Semiconductor Corp's current stock outlook, key industry dynamics, and growth prospects to determine if ON shares are a smart buy today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 94,
+      "href": "/blog/on-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108534994-1794002033786-gettyimages-2303376025-US_STOCKS.jpeg?v=1794261179&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is Now a Good Time to Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore our detailed Amer Sports Inc stock analysis revealing bearish trends, key risks, and long-term outlook in the textiles and apparel industry for informed investment decisions.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 57,
+      "href": "/blog/as-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Smart Buy in Today\u2019s Tech Landscape?",
+      "excerpt": "Explore Gartner, Inc.'s latest stock analysis, valuation insights, and industry outlook to determine if IT stock is poised for growth or cautious investment.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 33,
+      "href": "/blog/it-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108447198-1792682617727-gettyimages-2301325670-3h4a7040_ez6x7ery.jpeg?v=1792682661&w=1920&h=1080"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in Today\u2019s Market?",
+      "excerpt": "Explore Alexandria Real Estate Equities (ARE) stock forecast amid a struggling housing market and rising prices. Is ARE a smart buy for real estate investors?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 21,
+      "href": "/blog/are-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108560266-1795803602408-gettyimages-2305797078-261121_tohomes_111.jpeg?v=1795803714&w=1920&h=1080"
+    },
+    {
+      "ticker": "FOUR",
+      "title": "Shift4 Payments (FOUR) Stock Analysis 2026: Is FOUR a Buy Amid Evolving Financial Services Landscape?",
+      "excerpt": "Explore our detailed Shift4 Payments (FOUR) stock analysis for 2026, assessing its market position, growth prospects, and whether it's a buy in today's financial services sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/four-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Analyze Saratoga Investment Corp's current valuation, market positioning, and risks to determine if SAY stock is a smart buy in today's financial services sector.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/say-news-impact-2026-12-28-2353.html",
+      "published_date": "2026-12-28",
+      "generated_at": "2026-12-28T23:53:40.049622+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "ARE",
       "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is It A Buy Amid Real Estate Market Headwinds?",
@@ -49571,5 +49643,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-28T22:48:53.630857+00:00"
+  "market_data_as_of": "2026-12-28T23:53:40.049622+00:00"
 }

@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-29T20:14:47.627367+00:00",
+  "generated_at": "2026-12-29T21:25:09.394171+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore ON Semiconductor Corp's latest stock analysis, uncovering whether ON is a buy amid a neutral market sentiment and solid industry position.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 111,
+      "href": "/blog/on-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108578778-1798563075407-Betting_edit_1.png?v=1798563208&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is AS a Buy in the Textiles & Apparel Sector?",
+      "excerpt": "Discover an in-depth Amer Sports Inc stock analysis. We explore AS\u2019s financial snapshot, sector positioning, risks, and long-term growth potential for investors.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 59,
+      "href": "/blog/as-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575665-1797878780327-gettyimages-2310393489-ANTHROPIC_NASDAQ_100.jpeg?v=1797878836&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore Saratoga Investment Corp\u2019s latest stock performance, bearish market sentiment, and key risks affecting its financial services standing. Is SAY a buy now?",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 27,
+      "href": "/blog/say-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "HERE",
+      "title": "Here Group Limited (HERE) Stock Analysis: Is HERE a Buy in the Leisure Products Sector?",
+      "excerpt": "Explore our detailed HERE stock analysis to understand if this Leisure Products company presents a buying opportunity amid mixed market sentiment.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 20,
+      "href": "/blog/here-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ARE",
+      "title": "Alexandria Real Estate Equities (ARE) Stock Analysis: Is ARE a Buy in 2027?",
+      "excerpt": "Explore Alexandria Real Estate Equities (ARE) stock forecast and key risks as the real estate sector faces mixed signals in early 2027. Our detailed analysis.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 19,
+      "href": "/blog/are-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108341734-1785334177351-gettyimages-2287498019-AMAZON_EARNS.jpeg?v=1785334197&w=1920&h=1080"
+    },
+    {
+      "ticker": "PM",
+      "title": "Philip Morris International (PM) Stock Analysis: Is It Worth Buying Amid Bearish Sentiment?",
+      "excerpt": "Explore a detailed Philip Morris International (PM) stock analysis amid current bearish market sentiment, valuation concerns, and tobacco industry dynamics.",
+      "sentiment": "Bearish",
+      "score": -4,
+      "impact_score": 19,
+      "href": "/blog/pm-news-impact-2026-12-29-2125.html",
+      "published_date": "2026-12-29",
+      "generated_at": "2026-12-29T21:25:09.394171+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "HERE",
       "title": "Here Group Limited (HERE) Stock Analysis: Is HERE a Buy in Leisure Products?",
@@ -49715,5 +49787,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-29T20:14:47.627367+00:00"
+  "market_data_as_of": "2026-12-29T21:25:09.394171+00:00"
 }

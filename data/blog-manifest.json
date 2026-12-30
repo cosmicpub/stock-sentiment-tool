@@ -1,8 +1,68 @@
 {
-  "generated_at": "2026-12-29T21:25:09.394171+00:00",
+  "generated_at": "2026-12-30T23:42:14.255701+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore ON Semiconductor's current market position, financial snapshot, and growth prospects in our detailed ON stock analysis and forecast for investors.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 69,
+      "href": "/blog/on-news-impact-2026-12-30-2342.html",
+      "published_date": "2026-12-30",
+      "generated_at": "2026-12-30T23:42:14.255701+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "Saratoga Investment Corp (SAY) Stock Analysis: Is SAY a Buy in Financial Services?",
+      "excerpt": "Explore a detailed Saratoga Investment Corp (SAY) stock analysis highlighting valuation, market outlook, and risks to determine if SAY is a smart buy.",
+      "sentiment": "Neutral",
+      "score": 1,
+      "impact_score": 50,
+      "href": "/blog/say-news-impact-2026-12-30-2342.html",
+      "published_date": "2026-12-30",
+      "generated_at": "2026-12-30T23:42:14.255701+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108578778-1798563075407-Betting_edit_1.png?v=1798563208&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis 2026: Is This AI Play a Smart Buy Now?",
+      "excerpt": "C3.ai stock trades near $4.77 amid AI sector shifts. Explore our in-depth C3.ai 2026 stock analysis to uncover risks, opportunities, and the latest outlook.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 39,
+      "href": "/blog/ai-news-impact-2026-12-30-2342.html",
+      "published_date": "2026-12-30",
+      "generated_at": "2026-12-30T23:42:14.255701+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575046-1797632121874-gettyimages-2224118836-026a7744.jpeg?v=1797632162&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Is AS a Buy Amid Neutral Sentiment?",
+      "excerpt": "Explore our comprehensive Amer Sports Inc stock analysis for 2026, evaluating the neutral market sentiment and key factors influencing AS shares today.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 34,
+      "href": "/blog/as-news-impact-2026-12-30-2342.html",
+      "published_date": "2026-12-30",
+      "generated_at": "2026-12-30T23:42:14.255701+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis: Is IT a Buy in Today\u2019s Tech Landscape?",
+      "excerpt": "Explore Gartner's latest stock prospects, analyzing risks and growth potential amid a neutral market. Is IT set for a breakout or caution advised?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 19,
+      "href": "/blog/it-news-impact-2026-12-30-2342.html",
+      "published_date": "2026-12-30",
+      "generated_at": "2026-12-30T23:42:14.255701+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080"
+    },
     {
       "ticker": "ON",
       "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Neutral Sentiment?",
@@ -49787,5 +49847,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-29T21:25:09.394171+00:00"
+  "market_data_as_of": "2026-12-30T23:42:14.255701+00:00"
 }

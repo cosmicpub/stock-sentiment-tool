@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-31T20:01:40.747915+00:00",
+  "generated_at": "2026-12-31T20:58:41.263456+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Why the Bearish Sentiment Weighs on This Apparel Stock",
+      "excerpt": "Explore why Amer Sports Inc (AS), trading at $30.31, faces bearish waves amid geopolitical and market headwinds. Is AS a buy or a risk?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 71,
+      "href": "/blog/as-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575046-1797632121874-gettyimages-2224118836-026a7744.jpeg?v=1797632162&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy in 2027?",
+      "excerpt": "Explore ON Semiconductor's 2027 outlook with a clear-cut analysis of its financial health, industry position, risks, and growth prospects.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 63,
+      "href": "/blog/on-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis 2027: Is This AI Leader a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore C3.ai stock analysis for 2027. Despite current bearish sentiment, we dissect the risks and long-term promise in AI-driven tech. Is AI a buy now?",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 40,
+      "href": "/blog/ai-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108317066-1780605174833-gettyimages-2279864315-dji_20260604142551_0391_d_jnno5jik.jpeg?v=1780605378&w=1920&h=1080"
+    },
+    {
+      "ticker": "IT",
+      "title": "Gartner, Inc. (IT) Stock Analysis 2026: Is IT a Smart Buy Amid Market Uncertainties?",
+      "excerpt": "Explore Gartner's stock outlook for 2026 with in-depth analysis on its valuation, risks, and growth prospects in the technology sector. Is IT a buy now?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 29,
+      "href": "/blog/it-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108371110-1790868727203-gettyimages-2291530254-dmp260823210_feveratsky.jpeg?v=1790868768&w=1920&h=1080"
+    },
+    {
+      "ticker": "SAY",
+      "title": "SAY Stock Analysis: Is Saratoga Investment Corp a Smart Buy in 2027?",
+      "excerpt": "Analyze Saratoga Investment Corp's latest financial moves, stock snapshot, and what investors should watch in 2027. Is SAY the buy opportunity you\u2019ve been waiting for?",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 25,
+      "href": "/blog/say-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in 2027 Banking Sector?",
+      "excerpt": "Explore Byline Bancorp Inc's latest stock analysis for 2027. We break down its banking sector position, risks, opportunities, and whether BY is a buy now.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/by-news-impact-2026-12-31-2058.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:58:41.263456+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "BY",
       "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in Today\u2019s Banking Sector?",
@@ -49919,5 +49991,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-31T20:01:40.747915+00:00"
+  "market_data_as_of": "2026-12-31T20:58:41.263456+00:00"
 }

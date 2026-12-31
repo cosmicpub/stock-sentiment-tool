@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-30T23:42:14.255701+00:00",
+  "generated_at": "2026-12-31T20:01:40.747915+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Is BY a Buy in Today\u2019s Banking Sector?",
+      "excerpt": "Byline Bancorp Inc (BY) shows stable performance amid a neutral market sentiment. Our detailed BY stock analysis reviews its financial snapshot, industry position, and risks.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/by-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BACK",
+      "title": "IMAC Holdings Inc (BACK) Stock Analysis and Forecast: Is BACK a Buy in 2027?",
+      "excerpt": "Explore our detailed IMAC Holdings Inc (BACK) stock analysis covering recent price action, biotech industry trends, and key risks for investors in 2027.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/back-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080"
+    },
+    {
+      "ticker": "HAS",
+      "title": "Hasbro (HAS) Stock Analysis 2026: Is HAS a Buy Amid Leisure Market Challenges?",
+      "excerpt": "Explore Hasbro's latest financial health, market positioning, and investment potential in our detailed HAS stock analysis for 2026.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 14,
+      "href": "/blog/has-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108546873-1794259550674-Rubio_Vance.jpg?v=1794260307&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis 2026: Bearish Signals and What Investors Should Watch",
+      "excerpt": "Explore the bearish outlook on Amer Sports Inc (AS) stock amid industry challenges and global uncertainties. Get key insights and a detailed forecast.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 71,
+      "href": "/blog/as-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108575046-1797632121874-gettyimages-2224118836-026a7744.jpeg?v=1797632162&w=1920&h=1080"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Smart Buy Ahead of 2027?",
+      "excerpt": "Explore our detailed ON Semiconductor stock analysis to understand its 2027 outlook, industry position, risks, and whether ON stock is a buy right now.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 58,
+      "href": "/blog/on-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai (AI) Stock Analysis: Is Now the Time to Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore why C3.ai (AI) faces bearish pressures in 2026 and what investors should weigh before making a move. Our in-depth stock analysis highlights key risks and opportunities.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 40,
+      "href": "/blog/ai-news-impact-2026-12-31-2001.html",
+      "published_date": "2026-12-31",
+      "generated_at": "2026-12-31T20:01:40.747915+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108317066-1780605174833-gettyimages-2279864315-dji_20260604142551_0391_d_jnno5jik.jpeg?v=1780605378&w=1920&h=1080"
+    },
     {
       "ticker": "ON",
       "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Neutral Sentiment?",
@@ -49847,5 +49919,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-30T23:42:14.255701+00:00"
+  "market_data_as_of": "2026-12-31T20:01:40.747915+00:00"
 }

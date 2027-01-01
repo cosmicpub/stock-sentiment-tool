@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-31T20:58:41.263456+00:00",
+  "generated_at": "2027-01-01T20:11:36.870394+00:00",
   "source_data_updated_at": "2026-04-15T22:43:05.770919+00:00",
   "model": "gpt-4.1-mini",
   "posts": [
+    {
+      "ticker": "LAW",
+      "title": "CS Disco, Inc. (LAW) Stock Analysis: Is LAW a Buy Amid Tech Industry Shifts?",
+      "excerpt": "Explore a comprehensive CS Disco, Inc. (LAW) stock forecast as we dissect the technology firm's current price, industry position, and long-term prospects.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/law-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semiconductor Corp (ON) Stock Analysis: Is ON a Buy Amid Industry Headwinds?",
+      "excerpt": "Explore ON Semiconductor's 2027 outlook with a detailed stock analysis, valuation insights, and the risks investors should watch in the volatile semiconductor space.",
+      "sentiment": "Neutral",
+      "score": -1,
+      "impact_score": 107,
+      "href": "/blog/on-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080"
+    },
+    {
+      "ticker": "AS",
+      "title": "Amer Sports Inc (AS) Stock Analysis: Is This Textile Giant a Buy Amid Bearish Sentiment?",
+      "excerpt": "Explore our in-depth Amer Sports Inc (AS) stock analysis as bearish pressures mount. Discover key risks, valuation insights, and whether AS remains a buy in 2027.",
+      "sentiment": "Bearish",
+      "score": -3,
+      "impact_score": 86,
+      "href": "/blog/as-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "AI",
+      "title": "C3.ai, Inc. (AI) Stock Analysis: Is Now the Time to Buy or Beware?",
+      "excerpt": "C3.ai (AI) faces bearish pressure amid volatile AI market trends and geopolitical risks. Dive into this detailed analysis to understand the key risks and opportunities.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 31,
+      "href": "/blog/ai-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "BY",
+      "title": "Byline Bancorp Inc (BY) Stock Analysis: Why This Banking Stock Faces Bearish Headwinds in 2027",
+      "excerpt": "Explore our in-depth Byline Bancorp Inc (BY) stock analysis revealing bearish sentiment amid rising rate hike expectations and sector challenges in early 2027.",
+      "sentiment": "Bearish",
+      "score": -2,
+      "impact_score": 26,
+      "href": "/blog/by-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "ticker": "LAW",
+      "title": "CS Disco Inc (LAW) Stock Analysis: Is LAW a Buy in 2027?",
+      "excerpt": "Explore the latest CS Disco (LAW) stock analysis, including key metrics and what investors should consider before buying LAW shares in 2027.",
+      "sentiment": "Neutral",
+      "score": 0,
+      "impact_score": 15,
+      "href": "/blog/law-news-impact-2027-01-01-2011.html",
+      "published_date": "2027-01-01",
+      "generated_at": "2027-01-01T20:11:36.870394+00:00",
+      "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1400&q=80"
+    },
     {
       "ticker": "AS",
       "title": "Amer Sports Inc (AS) Stock Analysis: Why the Bearish Sentiment Weighs on This Apparel Stock",
@@ -49991,5 +50063,5 @@
   ],
   "mode": "morning",
   "source": "finnhub_general_news",
-  "market_data_as_of": "2026-12-31T20:58:41.263456+00:00"
+  "market_data_as_of": "2027-01-01T20:11:36.870394+00:00"
 }
